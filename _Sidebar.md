@@ -10,11 +10,11 @@
 * [[Sécurité Service Interne]]
 * [[Schéma]]
 
-# DNS
-* [[Analyse DNS]]
-* [[Implémentation DNS]]
-* [[Documentation DNS]]
-* [[Sécurité DNS]]
+# Hébergement et infra
+* [[Analyse H&I]]
+* [[Implémentation H&I]]
+* [[Documentation H&I]]
+* [[Sécurité H&I]]
 
 # WEB
 * [[Analyse WEB]]
