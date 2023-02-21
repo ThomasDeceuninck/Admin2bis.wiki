@@ -1,31 +1,21 @@
 # Introduction
 * [[Cahier des charges]]
 * [[Schéma WoodyToys]]
-* [[VPS]]
 
-# Service Interne
-* [[Analyse Service Interne]]
-* [[Implémentation Service Interne]]
-* [[Documentation Service Interne]]
-* [[Sécurité Service Interne]]
-* [[Schéma]]
-
-# Hébergement et infra
-* [[Analyse H&I]]
-* [[Implémentation H&I]]
-* [[Documentation H&I]]
-* [[Sécurité H&I]]
-
-# WEB
+# Analyses
+* [[Analyse Hébergement et infra]]
 * [[Analyse WEB]]
-* [[Implémentation WEB]]
-* [[Documentation WEB]]
-* [[Sécurité WEB]]
-
-# MAIL
 * [[Analyse MAIL]]
-* [[Implémentation MAIL]]
-* [[Documentation MAIL]]
+* [[Schéma Réseau d'entreprise]]
+
+# Déploiements
+* [[Déploiement DNS interne]]
+* [[Déploiement WEB]]
+* [[Déploiement MAIL]]
+
+# Sécurités
+* [[Sécurité Hébergement et infra]]
+* [[Sécurité WEB]]
 * [[Sécurité MAIL]]
 
 
