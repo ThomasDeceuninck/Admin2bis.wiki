@@ -21,7 +21,7 @@
 * [[Documentation]]
 * [[Sécurité]]
 
-# [Services internes](https://github.com/ThomasDeceuninck/Admin2bis/wiki/Services internes)
+# [Service interne](https://github.com/ThomasDeceuninck/Admin2bis/wiki/Service interne)
 * [[Analyse]]
 * [[Implémentation]]
 * [[Documentation]]
