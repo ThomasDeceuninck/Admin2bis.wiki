@@ -4,29 +4,29 @@
 * [[VPS]]
 
 # Service Interne
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
+* [[Analyse Service Interne]]
+* [[Implémentation Service Interne]]
+* [[Documentation Service Interne]]
+* [[Sécurité Service Interne]]
 * [[Schéma]]
 
 # DNS
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
+* [[Analyse DNS]]
+* [[Implémentation DNS]]
+* [[Documentation DNS]]
+* [[Sécurité DNS]]
 
 # WEB
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
+* [[Analyse WEB]]
+* [[Implémentation WEB]]
+* [[Documentation WEB]]
+* [[Sécurité WEB]]
 
 # MAIL
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
+* [[Analyse MAIL]]
+* [[Implémentation MAIL]]
+* [[Documentation MAIL]]
+* [[Sécurité MAIL]]
 
 
 
