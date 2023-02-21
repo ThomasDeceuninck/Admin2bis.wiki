@@ -1,6 +1,5 @@
 # Introduction
 * [[Cahier des charges]]
-* [[Schéma WoodyToys]]
 
 # Analyses
 * [[Analyse Hébergement et infra]]
