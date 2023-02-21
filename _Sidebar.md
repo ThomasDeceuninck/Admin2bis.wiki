@@ -1,28 +1,30 @@
-# [1. DNS]
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
-
-# [2. WEB]
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
-
-# [3. MAIL]
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
-
-# [4. Services internes]
-* [[Analyse]]
-* [[Implémentation]]
-* [[Documentation]]
-* [[Sécurité]]
-
-# [5. Hébergement]
+# [Introduction]
+* [[Cahier des charges]]
+* [[Schéma WoodyToys]]
 * [[VPS]]
+
+# [DNS]
+* [[Analyse]]
+* [[Implémentation]]
+* [[Documentation]]
+* [[Sécurité]]
+
+# [WEB]
+* [[Analyse]]
+* [[Implémentation]]
+* [[Documentation]]
+* [[Sécurité]]
+
+# [MAIL]
+* [[Analyse]]
+* [[Implémentation]]
+* [[Documentation]]
+* [[Sécurité]]
+
+# [Services internes]
+* [[Analyse]]
+* [[Implémentation]]
+* [[Documentation]]
+* [[Sécurité]]
 
 
