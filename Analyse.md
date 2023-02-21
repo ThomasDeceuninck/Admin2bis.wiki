@@ -17,8 +17,7 @@
 
 # Solution choisie et justification
 
-Nous avons choisi de partir sur le système DNS BIND. En effet, il est régulièrement mis à jour limitant le nombre de failles de sécurité exploitables, il supporte beaucoup de features modernes telles que l'IPV6, le DNSSEC (pour la sécurité), le RNDC (mise à jour configuration à distance de manière sécurisée ...). Sa documentation est conséquente et complète et sa base d'utilisateurs est importante, ce qui permet de nous faciliter la vie en cas de problème. Et pour terminer, BIND est compatible avec Linux donc fonctionnera sur nos VPS et il dispose de licences assez permissives (BSD, MLP 2.0).
-
+Nous avons choisi de partir sur le système DNS BIND. En effet, il est régulièrement mis à jour limitant le nombre de failles de sécurité exploitables, il supporte beaucoup de features modernes telles que l'IPV6, le DNSSEC (pour la sécurité), le RNDC (mise à jour configuration à distance de manière sécurisée ...). Sa documentation est conséquente et complète et sa base d'utilisateurs est importante, ce qui permet de nous faciliter la vie en cas de problème. Et pour terminer, BIND  a été la technologie utilisée lors de la création des fichiers de configuration du resolver interne sur les machines GNS3 de admin 1.
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté : 
 
 * Microsoft DNS : ce système est propriétaire et ne tourne pas sur Linux.
@@ -31,9 +30,9 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 * Installer BIND dans un container Docker 
 * SOA externe : 
   - les ports 53 en UDP et TCP seront accessibles par tous 
-  - il est autoritaire de la zone m1-4.ephec-ti.be.
+  - il est autoritaire de la zone woodytoys.be.
   - il ne peut pas y avoir de récursion
-  - il doit contenir les records pour les services www, b2b, mail, voidIP révoyer vers les bons containers Docker/ sur un autre VPS (si service sur un autre VPS)
+  - il doit contenir les records pour les services www, b2b et mail renvoyer vers les bons containers Docker
 
 * SOA interne : 
   - peut faire des récursions
