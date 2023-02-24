@@ -5,7 +5,6 @@
    - un site de vente réservée aux revendeurs en PHP, avec une base de données MySQL et dont l'URL est "b2b.woodytoys.be"
    - un site interne également en PHP et avec une db MySQL
 
-# Critères de comparaison
 # Comparaisons
 
 1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows.
@@ -20,7 +19,9 @@
 
 # Choix et justifications
 
-Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence ; il est compatible avec Linux donc fonctionnera sur nos VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1. 
+Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence ; il est compatible avec Linux donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
+
+# Critères de comparaison
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
@@ -31,13 +32,13 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 # Explication de la solution
 
 * Site vitrine : 
-  - URL : www.m1-4.ephec-ti.be (représente www.woodytoys.be)
+  - URL : www.ephec-ti.be (représente www.woodytoys.be)
   - Ecoute les requêtes HTTP (port TCP 80)
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Les fichiers partagés se trouvent dans /ver/www/html/vitrineWoody
 
 * Site B2B : 
-  - URL : b2b.m1-4.ephec-ti.be (représente b2b.woodytoys.be)
+  - URL : b2b.ephec-ti.be (représente b2b.woodytoys.be)
   - Ecoute les requêtes HTTP (port TCP 80)
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Configurer pour supporter le PHP (activer le module dédié)
@@ -45,7 +46,7 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 
 * Site interne 
 
-  - URL : www.local.m1-4.ephec-ti.be
+  - URL : www.local.ephec-ti.be
   - Ecoute les requêtes HTTP (port TCP 80)
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Configurer pour supporter le PHP (activer le module dédié)
