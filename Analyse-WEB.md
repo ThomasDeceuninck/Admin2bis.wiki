@@ -9,11 +9,24 @@
 
 1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows.
 
-2. Apache : service web très populaire. Il existe depuis 1995. Il est open source et sa dernière version date du 14 mars 2022.
+2. Apache : service web très populaire (59% des sites francais tournent dessus). Il existe depuis 1995. Il est open source et sa dernière version date du 17 janvier 2023.
 
-3. Nginx : service web également populaire. Il existe depuis 2004. Il est open source et sa dernière version date du 25 janvier 2022.
+3. Nginx : service web également populaire. Il existe depuis 2004. Il est open source et sa dernière version date du 25 octobre 2022.
 
-4. Google web service : service web de Google qui découle d'Apache.
+4. Google web service : service web de Google qui découle d'Apache et qui comprend l'hébergement en plus.
+
+# Développement durable
+
+![image](https://user-images.githubusercontent.com/73338107/221298207-402fd87f-cc1f-4eb1-a68a-447e052bf71a.png)
+
+le développement durable est la combinaison de 3 états qui arrivent à cohabiter dans un même projet. L'entreprise désireuse d'améliorer ces aspects nous allons nous y pencher également point par point.
+
+1. L'aspect social: Ce que nous pouvons faire c'est améliorer l'utilisation des sites internet en améliorant la qualité des sites ainsi que l'expérience utilisateur. Nous ne pouvons pas beaucoup plus faire sur ce point la car nous n'avons pas de contrôle sur les chartes de notre client à part nous engager à travailler dans la bonne entente et le respect entre nous. Il est à noter que l'entreprise Nginx n'est pas très transparente sur ses engagements.
+
+3. L'aspect économique: Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais que le rendement qualité prix s'inscrive dans un contexte cohérent. Par chance nos choix sont pour la plupart gratuit et opensource, mais on peut se poser la question de la propriété. Par exemple le Google web service est un dérivé non open source de Apache qui à pour seul intérêt de faciliter le processus et de proposer un hébergement à moindre frais. Nous pouvons également accuser IIS du même problème. Microsoft n'étant pas non plus opensource, ils ont à coeur de cloisonner au maximum les technologies qui le sont afin de s'approprier des parts de marché et tenter de se créer un monopole (source venant de la conférence d'admin2 de 2022).
+
+4. L'aspect écologique: Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). Parmis des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT. 
+
 
 
 
@@ -21,13 +34,13 @@
 
 Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence ; il est compatible avec Linux donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
 
-# Critères de comparaison
+# Critères de refus
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
-* IIS : ce service est propriétaire et ne tourne pas sur Linux.
+* IIS : ce service est propriétaire et ne tourne pas sur Linux et ne correspond pas aux principes de développements durable que nous défendons.
 * Nginx : il n'est pas possible d'intégrer de module PHP directement et nécessite d'utiliser l'aspect reverse proxy du service pour cela, ce qui complique la configuration en général. 
-* Google web service : ce service est propriétaire.
+* Google web service : ce service est propriétaire et ne correspond pas aux principes de développements durable que nous défendons.
 
 # Explication de la solution
 
