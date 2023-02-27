@@ -17,7 +17,7 @@
 
 4. Google web service : service web de Google qui découle d'Apache et qui comprend l'hébergement en plus.
 
-# Développement durable
+## Développement durable
 
 ![image](https://user-images.githubusercontent.com/73338107/221298207-402fd87f-cc1f-4eb1-a68a-447e052bf71a.png)
 
