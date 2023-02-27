@@ -23,11 +23,17 @@
 
 le développement durable est la combinaison de 3 états qui arrivent à cohabiter dans un même projet. L'entreprise désireuse d'améliorer ces aspects nous allons nous y pencher également point par point.
 
-1. L'aspect social: Ce que nous pouvons faire c'est améliorer l'utilisation des sites internet en améliorant la qualité des sites ainsi que l'expérience utilisateur. Nous ne pouvons pas beaucoup plus faire sur ce point la car nous n'avons pas de contrôle sur les chartes de notre client à part nous engager à travailler dans la bonne entente et le respect entre nous. Il est à noter que l'entreprise Nginx n'est pas très transparente sur ses engagements.
+### 1. L'aspect social:
 
-3. L'aspect économique: Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais que le rendement qualité prix s'inscrive dans un contexte cohérent. Par chance nos choix sont pour la plupart gratuit et opensource, mais on peut se poser la question de la propriété. Par exemple le Google web service est un dérivé non open source de Apache qui à pour seul intérêt de faciliter le processus et de proposer un hébergement à moindre frais. Nous pouvons également accuser IIS du même problème. Microsoft n'étant pas non plus opensource, ils ont à coeur de cloisonner au maximum les technologies qui le sont afin de s'approprier des parts de marché et tenter de se créer un monopole (source venant de la conférence d'admin2 de 2022).
+Ce que nous pouvons faire c'est améliorer l'utilisation des sites internet en améliorant la qualité des sites ainsi que l'expérience utilisateur. Nous ne pouvons pas beaucoup plus faire sur ce point la car nous n'avons pas de contrôle sur les chartes de notre client à part nous engager à travailler dans la bonne entente et le respect entre nous. Il est à noter que l'entreprise Nginx n'est pas très transparente sur ses engagements.
 
-4. L'aspect écologique: Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). 
+### 3. L'aspect économique: 
+
+Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais que le rendement qualité prix s'inscrive dans un contexte cohérent. Par chance nos choix sont pour la plupart gratuit et opensource, mais on peut se poser la question de la propriété. Par exemple le Google web service est un dérivé non open source de Apache qui à pour seul intérêt de faciliter le processus et de proposer un hébergement à moindre frais. Nous pouvons également accuser IIS du même problème. Microsoft n'étant pas non plus opensource, ils ont à coeur de cloisonner au maximum les technologies qui le sont afin de s'approprier des parts de marché et tenter de se créer un monopole (source venant de la conférence d'admin2 de 2022).
+
+### 4. L'aspect écologique: 
+
+Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). 
 
 
 
