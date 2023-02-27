@@ -5,7 +5,9 @@
    - un site de vente réservée aux revendeurs en PHP, avec une base de données MySQL et dont l'URL est "b2b.woodytoys.be"
    - un site interne également en PHP et avec une db MySQL
 
-# Comparaisons
+# Frontend
+
+## Comparaisons 
 
 1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows.
 
@@ -25,16 +27,16 @@ le développement durable est la combinaison de 3 états qui arrivent à cohabit
 
 3. L'aspect économique: Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais que le rendement qualité prix s'inscrive dans un contexte cohérent. Par chance nos choix sont pour la plupart gratuit et opensource, mais on peut se poser la question de la propriété. Par exemple le Google web service est un dérivé non open source de Apache qui à pour seul intérêt de faciliter le processus et de proposer un hébergement à moindre frais. Nous pouvons également accuser IIS du même problème. Microsoft n'étant pas non plus opensource, ils ont à coeur de cloisonner au maximum les technologies qui le sont afin de s'approprier des parts de marché et tenter de se créer un monopole (source venant de la conférence d'admin2 de 2022).
 
-4. L'aspect écologique: Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). Parmis des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT. 
+4. L'aspect écologique: Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). 
 
 
 
 
-# Choix et justifications
+## Choix et justifications
 
 Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence ; il est compatible avec Linux donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
 
-# Critères de refus
+## Critères de refus
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
@@ -42,7 +44,7 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 * Nginx : il n'est pas possible d'intégrer de module PHP directement et nécessite d'utiliser l'aspect reverse proxy du service pour cela, ce qui complique la configuration en général. 
 * Google web service : ce service est propriétaire et ne correspond pas aux principes de développements durable que nous défendons.
 
-# Explication de la solution
+## Explication de la solution
 
 * Site vitrine : 
   - URL : www.ephec-ti.be (représente www.woodytoys.be)
@@ -64,3 +66,5 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Configurer pour supporter le PHP (activer le module dédié)
   - Les fichiers partagés se trouvent dans /ver/www/html/interneWoody
+
+# Bases de données
