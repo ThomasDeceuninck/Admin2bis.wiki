@@ -34,7 +34,7 @@ le développement durable est la combinaison de 3 états qui arrivent à cohabit
 
 ## Choix et justifications
 
-Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence ; il est compatible avec Linux donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
+Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence et colle avec nos valeurs de développement durable; il est compatible avec UNIX (donc linux) donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
 
 ## Critères de refus
 
