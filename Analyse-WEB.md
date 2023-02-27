@@ -74,3 +74,5 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
   - Les fichiers partagés se trouvent dans /ver/www/html/interneWoody
 
 # Bases de données
+
+nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormément de choix d'implémentation différentes. une solution à été trouvée [ici ](https://hub.docker.com/_/mysql) 
