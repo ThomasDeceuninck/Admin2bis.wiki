@@ -79,7 +79,7 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 # bibliographie
 
-## 24/02/2023
+### 24/02/2023
 
 https://fr.wikipedia.org/wiki/Apache_HTTP_Server
 
@@ -92,3 +92,7 @@ https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apac
 https://www.microsoft.com/fr-fr/sustainability
 
 https://buzut.developpez.com/tutoriels/optimisation-nginx/
+
+https://fr.wikipedia.org/wiki/NGINX
+
+https://rdr-it.com/windows-10-installer-un-serveur-web-iis/
