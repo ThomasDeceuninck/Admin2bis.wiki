@@ -64,6 +64,8 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Configurer pour supporter le PHP (activer le module dédié)
   - Les fichiers partagés se trouvent dans /ver/www/html/b2b
+  - Communique avec la DB sur un autre container situé dans la DMZ2 via son port 3306 à travers le FW1 et FW2
+
 
 * Site interne 
 
@@ -72,6 +74,7 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
   - Si HTTPS, rediriger les requêtes du port 80 sur le port TCP 443 
   - Configurer pour supporter le PHP (activer le module dédié)
   - Les fichiers partagés se trouvent dans /ver/www/html/interneWoody
+  - Communique avec la DB sur un autre container situé dans la DMZ2 via son port 3306 à travers le FW2
 
 # Bases de données
 
