@@ -76,3 +76,19 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 # Bases de données
 
 nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormément de choix d'implémentation différentes. une solution à été trouvée [ici ](https://hub.docker.com/_/mysql) 
+
+# bibliographie
+
+## 24/02/2023
+
+https://fr.wikipedia.org/wiki/Apache_HTTP_Server
+
+https://hub.docker.com/_/mysql
+
+https://sustainability.google/intl/fr/commitments/
+
+https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/
+
+https://www.microsoft.com/fr-fr/sustainability
+
+https://buzut.developpez.com/tutoriels/optimisation-nginx/
