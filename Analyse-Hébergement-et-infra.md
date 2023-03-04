@@ -8,9 +8,9 @@ L'entreprise Woodytoys souhaite héberger les différents services crée sur le 
 
 ## - Les serveurs privées virtuels :
 
-1. OVHcloud : "La société affirme desservir plus d’un million et demi de clients, en s’appuyant sur un réseau de 32 datacenters, répartis entre l’Europe, l’Amérique du Nord et l’Asie Pacifique."[^1] OVH est un bonne hébergeur dans la généralité Bonne performance dans l'ensemble, il est très utilisé et on peut facilement trouvé des infos sur internet pour la maintenance du serveur privé virtuels. C'est une assez grand entreprise elle possède 2700 employés.
+1. OVHcloud : "La société affirme desservir plus d’un million et demi de clients, en s’appuyant sur un réseau de 32 datacenters, répartis entre l’Europe, l’Amérique du Nord et l’Asie Pacifique."[1] OVH est un bonne hébergeur dans la généralité Bonne performance dans l'ensemble, il est très utilisé et on peut facilement trouvé des infos sur internet pour la maintenance du serveur privé virtuels. C'est une assez grand entreprise elle possède 2700 employés.
 
-2. Ionos : "Elle revendique plus de 13 millions de clients à travers le monde et plus de 19 millions de noms de domaines enregistrés." [^2] Dans une majorité d'avis on dis que Ionos est bien moins performant que d'autre hébergeur. Ils ont une grande capacité d'hébergement et sont très gros sur le marché ils possèdent 9000 employés, historiquement ils font parti des premiers organisme d'hébergement cloud.
+2. Ionos : "Elle revendique plus de 13 millions de clients à travers le monde et plus de 19 millions de noms de domaines enregistrés."[2] Dans une majorité d'avis on dis que Ionos est bien moins performant que d'autre hébergeur. Ils ont une grande capacité d'hébergement et sont très gros sur le marché ils possèdent 9000 employés, historiquement ils font parti des premiers organisme d'hébergement cloud.
 
 3. Hostinger : Fondée en 2004, cette entreprise est très apprécié de ses utilisateurs. Les utilisateurs possède un accès root complet sur leur VPS et les serveur supportent l'adressage IPV4 et IPV6. Considéré comme très rapide par rapport a d'autre hébergeur, Hostinger est beaucoup plus petit que les 2 autres entreprise présenté au dessus, Ils possèdent plus de 1000 employés.
 
@@ -43,8 +43,8 @@ L'entreprise Woodytoys souhaite héberger les différents services crée sur le 
 - Amazon Web Services : 750h par mois gratuitement pendant 12 mois
 - Heroku : 13 $ par mois pendant 12 mois gratuitement avec github student developper pack
 
-[^1] : https://fr.wikipedia.org/wiki/OVHcloud
-[^2] : https://fr.wikipedia.org/wiki/IONOS_by_1%261
+[1] : https://fr.wikipedia.org/wiki/OVHcloud
+[2] : https://fr.wikipedia.org/wiki/IONOS_by_1%261
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
