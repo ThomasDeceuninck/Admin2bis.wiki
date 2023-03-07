@@ -20,7 +20,6 @@ Nous allons partir sur le choix de mettre 2 firewalls dans l'objectif de protég
 
 Dans la trusted zone nous mettrons les services qui ne sont utiles que depuis l'intérieur de l'entreprise. Ils sont composés de l'intranet et du soa interne ainsi que du resolver pour permettre aux employés de trouver les services qu'ils recherchent.
 
-## justification
 # Infrastructure et hébergement
 ## explication 
 ## justification
