@@ -8,14 +8,31 @@ De quoi sera composée cette infrastructure :
 
 - zone interne, cette zone sera accessible uniquement aux employés. Il faut donc pour ceci configurer une passerelle VPN pour que les employés de l'entreprise puissent accéder à cette zone interne qui se trouvera dans un serveur cloud.
 - DMZ, cette zone sera accessible depuis l'extérieur par les clients et par les employés depuis l'intérieur de l'entreprise. Pour cela il faut configurer une adresse IP publique à la DMZ et configurer une règle pare-feu. Ce service se trouvera également sur le serveur cloud.
+***Partie a corrigé
+- Le client nous demande également une base de données pour ces sites web. Il faudrait donc pouvoir isolé cette base de donnée de la zone interne et de la DMZ, pour cela on créera une seconde DMZ auxquels seuls les serveur web auront accès.
+- Afin de faire communiquer nos différents réseaux entre eux il faudrait pouvoir configuré un routeur qui ferait le pont entre la DMZ et la zone interne.
+- Pour sécuriser toute cette infrastructures on doit pouvoir sécurisé tout ça avec des pare-feu, il en faudrait au minimum 3. Le premier sera utilisé pour sécurisé l'ensemble de l'infrastructure, c'est dans ce premier que ce fera la publication de port. Le second pare-feu protègera les accès a la zone interne et le dernier protègera uniquement la seconde DMZ dans laquel se trouvera donc la base de données.
+***
 
 ## Architecture
 
 Pour réaliser ce travail, plusieurs services cloud sont à notre disposition pour répondre à nos besoin :
 
-- Commençons avec une architecture cloud type IaaS. Si nous utilisons ce type d'architecture, nous opterons pour des serveurs virtuels privés. C'est un moyen rapide et efficace à mettre en place car nous allons alors simplement installer une machine virtuel sur le serveur et ensuite nous devrons installer le service docker dessus et monter notre infrastructure avec la zone interne, la DMZ et les différent pare-feu. Pour finir il n'y aura plus qu'à configurer une passerelle VPN pour les employés et configurer une adresse IP publique pour la DMZ.
+- Commençons avec une architecture cloud type IaaS. Si nous utilisons ce type d'architecture, nous opterons pour des serveurs virtuels privés. C'est un moyen rapide et efficace à mettre en place car nous allons alors simplement installer une machine virtuel sur le serveur et ensuite nous devrons installer le service docker dessus et monter notre infrastructure avec la zone interne, les 2 DMZ et les différent pare-feu.
 
-- Une seconde solution serait d'utiliser une architecture cloud type PaaS. Dans ce cas nous n'aurons plus besoin d'installer de machine virtuelle ou même docker, il faudra juste qu'on monte nos images docker sur le cloud et qu'on utilise un service de réseaux virtuel pour séparer nos différentes zones. Pour terminer même chose sur un VPS, il va falloir configurer une passerelle VPN et une adresse IP publique pour la DMZ.
+***Partie a corrigé
+Il faudra également pensé au routages des différents conteneur. Pour cela 2 possibilité s'offre a nous, soit on conteneurise un routeur qui fera ce travail soit on utilise le service de routage de Docker.
+***
+
+Pour finir il n'y aura plus qu'à configurer une passerelle VPN pour les employés et configurer une adresse IP publique pour la DMZ.
+
+- Une seconde solution serait d'utiliser une architecture cloud type PaaS. Dans ce cas nous n'aurons plus besoin d'installer de machine virtuelle ou même docker, il faudra juste qu'on monte nos images docker sur le cloud et qu'on utilise un service de réseaux virtuel pour séparer nos différentes zones. 
+
+***Partie a corrigé
+Pour faire le routage de nos conteneur, on peut utilisé la même technique que sur les services VPS, soit conteneurisé un routeur soit utilisé un le routage des service de réseaux virtuels.
+*** 
+
+Pour terminer même chose sur un VPS, il va falloir configurer une passerelle VPN et une adresse IP publique pour la DMZ.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -23,7 +40,7 @@ Pour réaliser ce travail, plusieurs services cloud sont à notre disposition po
 
 ## - Les serveurs privées virtuels :
 
-1. OVHcloud : "La société affirme desservir plus d’un million et demi de clients, en s’appuyant sur un réseau de 32 datacenters, répartis entre l’Europe, l’Amérique du Nord et l’Asie Pacifique."[1] OVH est un bon hébergeur dans la généralité. Bonnes performances dans l'ensemble, il est très utilisé et on peut facilement trouver des infos sur internet pour la maintenance du serveur privé virtuel. C'est une assez grande entreprise qui possède 2700 employés.
+1. OVHcloud : "La société affirme desservir plus d’un million et demi de clients, en s’appuyant sur un réseau de 32 datacenters, répartis entre l’Europe, l’Amérique du Nord et l’Asie Pacifique."[1] L'entreprise possède actuellement 2700 employées, 
 
 2. Ionos : "Elle revendique plus de 13 millions de clients à travers le monde et plus de 19 millions de noms de domaines enregistrés."[2] Dans une majorité d'avis on dit que Ionos est bien moins performant que d'autres hébergeurs. Ils ont une grande capacité d'hébergement et sont très gros sur le marché avec leurs 9000 employés, historiquement ils font partie des premiers organismes d'hébergement cloud.
 
@@ -31,18 +48,17 @@ Pour réaliser ce travail, plusieurs services cloud sont à notre disposition po
 
 4. InMotion Hosting : C'est un hébergeur qui se veut être éco-responsable, donc en adéquation avec les idées de développement durable de l'entreprise Woodytoys. L'entreprise est classée 20ème en 2015 dans le market share U.S. C'est l'entreprise la plus petite présentée ici, ils possèdent environ 50 employés.
 
-### Les tarifs des différents hébergeurs évoqués ci-dessus :
+### Les tarifs mensuels des différents hébergeurs évoqués ci-dessus :
 
-- OVHcloud : Starter --> 3.50€, 1vCore, 2Go Ram, 20Go SSD, 100Mbit/s \
-             Essential --> 11,50€, 2vCore, 4Go Ram, 80Go SSD, 500Mbit/s
-
-- Ionos : VPS M --> 4€, 2vCore, 2Go Ram, 80Go SSD, BP ? \
-          VPS L --> 8€, 2vCore, 5Go Ram, 120Go SSD, BP ?
-
-- Hostinger : VPS 2 --> 4.99€, Core ?, 2Go Ram, 40Go SSD, 2To BP \
-              VPS 4 --> 15.95€, Core ?, 4Go Ram, 80Go SSD, 4To BP
-
-- Inmotion hosting : VPS 4Go Ram --> 9.99$, 2vCore, 4Go Ram, 90Go SSD, 2TB BP
+| Nom des hébergeur | Nom des VPS | Prix   | Processeur virutel | Mémoire Vive | Stockage  | Vitesse de connexion |
+|-------------------|-------------|--------|--------------------|--------------|-----------|----------------------|
+| OVHcloud          | Starter     | 3.50€  | 1vCore             | 2Go Ram      | 20Go SSD  | 100Mbit/s            |
+|                   | Essential   | 11.50€ | 2vCore             | 4Go Ram      | 80Go SSD  | 500Mbit/s            |
+| Ionos             | VPS M       | 4€     | 2vCore             | 2Go Ram      | 80Go SSD  | Non défini           |
+|                   | VPS L       | 8€     | 2vCore             | 5Go Ram      | 120Go SSD | Non défini           |
+| Hostinger         | VPS 2       | 4.99€  | Non défini         | 2Go Ram      | 40Go SSD  | 2To BP               |
+|                   | VPS 4       | 15.95€ | Non défini         | 4Go Ram      | 80Go SSD  | 4To BP               |
+| Inmotion Hosting  | VPS 4Go Ram | 9.99$  | 2vCore             | 4Go Ram      | 90Go SSD  | 2To BP               |
 
 [1] : https://fr.wikipedia.org/wiki/OVHcloud \
 [2] : https://fr.wikipedia.org/wiki/IONOS_by_1%261
@@ -111,6 +127,5 @@ Question 3 : "est ce que je peux combiner le service Vnet de azure avec leur ser
 L'IA m'a répondue que effectivement si je combinais le service ACI et VNet de Azure je pourrais monter mon infrastructure et que je devais configurer une passerelle VPN et une adresse IP publique.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
------------
 
 Alex Apostolidis 2TL2-6
