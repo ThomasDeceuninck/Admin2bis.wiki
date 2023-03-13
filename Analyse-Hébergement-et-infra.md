@@ -8,11 +8,9 @@ De quoi sera composée cette infrastructure :
 
 - zone interne, cette zone sera accessible uniquement aux employés. Il faut donc pour ceci configurer une passerelle VPN pour que les employés de l'entreprise puissent accéder à cette zone interne qui se trouvera dans un serveur cloud.
 - DMZ, cette zone sera accessible depuis l'extérieur par les clients et par les employés depuis l'intérieur de l'entreprise. Pour cela il faut configurer une adresse IP publique à la DMZ et configurer une règle pare-feu. Ce service se trouvera également sur le serveur cloud.
-***Partie a corrigé
-- Le client nous demande également une base de données pour ces sites web. Il faudrait donc pouvoir isolé cette base de donnée de la zone interne et de la DMZ, pour cela on créera une seconde DMZ auxquels seuls les serveur web auront accès.
-- Afin de faire communiquer nos différents réseaux entre eux il faudrait pouvoir configuré un routeur qui ferait le pont entre la DMZ et la zone interne.
-- Pour sécuriser toute cette infrastructures on doit pouvoir sécurisé tout ça avec des pare-feu, il en faudrait au minimum 3. Le premier sera utilisé pour sécurisé l'ensemble de l'infrastructure, c'est dans ce premier que ce fera la publication de port. Le second pare-feu protègera les accès a la zone interne et le dernier protègera uniquement la seconde DMZ dans laquelle se trouvera donc la base de données.
-***Fin
+- Le client nous demande également une base de données pour ces sites web. Il faudrait donc pouvoir isoler cette base de données de la zone interne et de la DMZ. Pour cela, on créera une seconde DMZ à laquelle seuls les serveurs web auront accès.
+- Afin de faire communiquer nos différents réseaux entre eux, il faudrait pouvoir configurer un routeur qui ferait le pont entre la DMZ et la zone interne.
+- Pour sécuriser toute cette infrastructure, on doit pouvoir sécuriser tout cela avec des pares-feux ; il en faudrait au minimum 3. Le premier sera utilisé pour sécuriser l’ensemble de l’infrastructure. C’est dans ce premier que se fera la publication de port. Le second pare-feu protégera les accès à la zone internet. Enfin, le dernier protégera uniquement la seconde DMZ dans laquelle se trouvera donc la base de données.
 
 ## Architecture
 
@@ -20,17 +18,13 @@ Pour réaliser ce travail, plusieurs services cloud sont à notre disposition po
 
 - Commençons avec une architecture cloud type IaaS. Si nous utilisons ce type d'architecture, nous opterons pour des serveurs virtuels privés. C'est un moyen rapide et efficace à mettre en place car nous allons alors simplement installer une machine virtuel sur le serveur et ensuite nous devrons installer le service docker dessus et monter notre infrastructure avec la zone interne, les 2 DMZ et les différent pare-feu.
 
-***Partie a corrigé
-Il faudra également pensé au routages des différents conteneur. Pour cela 2 possibilité s'offre a nous, soit on conteneurise un routeur qui fera ce travail soit on utilise le service de routage de Docker.
-***Fin
+- Il faudra également penser aux routages des différents conteneurs. Pour cela, 2 possibilités s'offrent à nous: soit on conteneurise un routeur qui fera ce travail, soit on utilise le service de routage de Docker.
 
 Pour finir il n'y aura plus qu'à configurer une passerelle VPN pour les employés et configurer une adresse IP publique pour la DMZ.
 
 - Une seconde solution serait d'utiliser une architecture cloud type PaaS. Dans ce cas nous n'aurons plus besoin d'installer de machine virtuelle ou même docker, il faudra juste qu'on monte nos images docker sur le cloud et qu'on utilise un service de réseaux virtuel pour séparer nos différentes zones. 
 
-***Partie a corrigé
-Pour faire le routage de nos conteneur, on peut utilisé la même technique que sur les services VPS, soit conteneurisé un routeur soit utilisé un le routage des service de réseaux virtuels.
-***Fin
+- Pour faire le routage de nos conteneur, on peut utilisé la même technique que sur les services VPS : soit conteneuriser un routeur, soit utiliser un le routage des services de réseaux virtuels.
 
 Pour terminer même chose sur un VPS, il va falloir configurer une passerelle VPN et une adresse IP publique pour la DMZ.
 
@@ -38,10 +32,10 @@ Pour terminer même chose sur un VPS, il va falloir configurer une passerelle VP
 
 # Critères pour le choix de l'hébergeur
 
-- Il faut que je puisse facilement trouver de la documentation sur mon hébergeur, si je perd trop de temps a régler mon soucis ou si je ne trouve pas de solution a un problème rencontré pendant la mise en place de mon infrastructure, dans le cas contraire je perdrais beaucoup de temps ce qui impactera l'entreprise Woodytoys également.
-- Il faut aussi que je puisse trouvé plusieurs services en adéquation pour l'infrastructure, si je peux combiner plusieurs services entre eux cela améliorera la qualité du service et la mise en place pourra se faire plus facilement.
-- Il faut que le prix de leurs services ne soit pas exorbitant, en tant qu'étudiant je ne peux pas mettre beaucoup d'argent dans des services d'hébergement cloud.
-- Il faut que leurs services ne soit pas trop complexe, si le service est trop complexe a mettre en place cela me fera perdre du temps et à l'entreprise également. 
+- Il faut que je puisse facilement trouver de la documentation sur mon hébergeur si je perds trop de temps à régler mon souci, ou si je ne trouve pas de solution à un problème rencontré pendant la mise en place de mon infrastructure. Dans le cas contraire, je perdrais beaucoup de temps, ce qui impactera l'entreprise Woodytoys également.
+- Il faut aussi que je puisse trouver plusieurs services en adéquation pour l'infrastructure. Si je peux combiner plusieurs services entre eux, cela améliorera la qualité du service et la mise en place pourra se faire plus facilement.
+- Il faut que le prix de leurs services ne soit pas exorbitant: en tant qu'étudiant, je ne peux pas mettre beaucoup d'argent dans des services d'hébergement cloud.
+- Il faut que leur service ne soit pas trop complexe. Si le service est trop complexe à mettre en place, cela me fera perdre du temps à moi et à l'entreprise également.
 
 ----
 
@@ -78,27 +72,23 @@ Voici des avis sur InMotion Hosting : \
 |                   | VPS 4       | 15.95€ | Non défini         | 4Go Ram      | 80Go SSD  | 4To BP               |
 | Inmotion Hosting  | VPS 4Go Ram | 9.99$  | 2vCore             | 4Go Ram      | 90Go SSD  | 2To BP               |
 
-(Ce ne sont pas les seuls machine proposé par les fournisseurs, d'autres sont disponible mais celle listé ci-dessus sont suffisante pour le projet)
+(Ce ne sont pas les seuls machines proposer par les fournisseurs, d'autres sont disponible mais celle listées ci-dessus sont suffisantes pour le projet)
 
 ## - D'autres solutions :
 
 1. Microsoft Azure : L'un des services les plus populaire pour les services clouds. 2ème plus gros service cloud sur le marché après AWS.[7] Microsoft Azure est très complet sur les services qu'il propose. On peut trouver des services pour pleins de besoins différents, la popularité de l'hébergeur fait que pleins de documentations existent pour tous les services qu'il propose.
 
-***Partie à corriger
-Pour notre besoin 4 services peuvent nous être utiles : 
-- Virtual Machine : Une machine virtuelle Linux nous est proposé, il ne nous restera plus qu'a installer docker et faire la mise en place de nos services.
-- Azure Kubernetes Services : Ou alors utiliser Azure Kubernetes Services qui est la meilleur des solutions pour les besoins actuels du projet, mais c'est également la solution la plus difficile à mettre en place.
-- Azure Containers Instance : Azure Container Instance avec leurs outils VNet pour séparer les réseaux entre eux. On peut également utiliser le déploiement d'une machine virtuelle pour ensuite héberger nos conteneurs dessus, ce serait la solution la plus simple à réaliser.
-- Cluster Service Fabric : Est a l'image de Kubernetes Services, très complexe mais répond à tout nos besoin.
-***Fin
+Pour notre besoin, 4 services peuvent nous être utiles :
+- Virtual Machine : Une machine virtuelle Linux nous est proposée. Il ne nous restera plus qu'a installer docker et faire la mise en place de nos services.
+- Azure Kubernetes Services : Nous pouvons également utiliser Azure Kubernetes Services, la meilleure solution pour les besoins actuels du projet, mais également la plus difficile à mettre en place.
+- Azure Containers Instance : Azure Container Instance, avec leurs outils VNet, permettent de séparer les réseaux entre eux. On peut également utiliser le déploiement d'une machine virtuelle pour ensuite héberger nos conteneurs dessus ; ce serait la solution la plus simple à réaliser.
+- Cluster Service Fabric : Ce dernier est à l'image de Kubernetes Services. Il est très complexe mais répond à tous nos besoins.
 
 2. Amazon Web Services : Le plus gros service cloud sur le marché.[7] A l'image de Azure, AWS propose également pleins de services cloud différents, pour pleins de besoins différents. Du fait que ce soit le service cloud le plus utilisé au monde, une grande quantité de documentation est également disponible pour eux.
 
-***Partie à corriger
-Pour nos besoins 2 services sont possible avec AWS:
-- Amazon lightsail : dans ce cas on l'utilisera comme le service de machines virtuelle de Azure.
-- Amazon EC2 : dans ce cas on l'utilisera comme le service ACI.
-***Fin
+Pour nos besoins, 2 services sont possibles avec AWS:
+- Amazon lightsail : dans ce cas, on l'utilisera comme le service des machines virtuelles de Azure.
+- Amazon EC2 : dans ce cas, on l'utilisera comme le service ACI.
 
 3. Heroku : Par rapport aux autres entreprises, Heroku est plus petite et plus récente. Mais ils ont de bons avis sur internet et dans l'ensemble les clients sont satisfaits de leurs services. Du fait que l'hébergeur possède une toute petite part du marché il y a beaucoup moins de documentation sur eux que les 2 précédemment cités.
 
@@ -123,13 +113,10 @@ Heroku :
 
 ## Le type de service qu'on utilisera : 
 
-Pour notre projet on utilisera un service CaaS tel que ACI ou EC2. Ce sont des services qui sont directement adapté pour l'hébergement de conteneurs.
-"Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité." [1]
-Comme dis plutôt, je base mes choix d'hébergement sur l'efficacité et la rapidité de mise en place de l'infrastructure, le CaaS répond bien mieux a ces besoin qu'un IaaS.
+Pour notre projet, on utilisera un service CaaS tel que ACI ou EC2. Ce sont des services qui sont directement adaptés pour l'hébergement de conteneurs. « Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité. » [11] Comme dit plus tôt, je base mes choix d'hébergement sur l'efficacité et la rapidité de mise en place de l'infrastructure : le CaaS répond bien mieux a ces besoins qu'un IaaS.
 
 ## Choix de l'hébergeur : 
 
-***Partie à corriger
 | Hébergeur | Documentation | Services utilisables | Prix | IaaS ou CaaS |
 |-----------|---------------|----------------------|------|--------------|
 | OVHcloud  |      [x]      |           1          | $    |     IaaS     |
@@ -140,13 +127,7 @@ Comme dis plutôt, je base mes choix d'hébergement sur l'efficacité et la rapi
 | AWS       |      [x]      |           2          | $$$  | IaaS et CaaS |
 | Heroku    |      [x]      |           1          | $    |     CaaS     |
 
-Ce tableau récapitule les point que j'attend d'un hébergeur.
-Si je choisi de prendre un service CaaS alors mon choix se réduit a 3 possibilité qui sont AWS, Azure et Heroku. Mais ce qui sont le plus utilisé et qui possède un grosse quantité de service ce sont AWS et Azure, Azure à un coup d'avance sur AWS car il possède plus de services.
-Le seul point que Azure ne respecte pas dans mes critères c'est le prix, mais un crédit étudiant de 100$ est proposé par github student pack ce qui fait que mes frais sont beaucoup moins élevé en tant qu'étudiant.
-***Fin
-
-
-[1] 
+Ce tableau récapitule les points que j'attends d'un hébergeur. Si je choisis de prendre un service CaaS, alors mon choix se réduit à 3 possibilités, qui sont AWS, Azure et Heroku. Mais ceux qui sont le plus utilisés et qui possèdent une grosse quantité de services sont AWS et Azure. Azure a un coup d'avance sur AWS car il possède plus de services. Le seul point qu’Azure ne respecte pas dans mes critères est le prix, mais un crédit étudiant de 100$ est proposé par github student pack ce qui fait que mes frais sont beaucoup moins élevés en tant qu'étudiant.
 
 ----
 
