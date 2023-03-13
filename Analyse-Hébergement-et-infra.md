@@ -80,12 +80,9 @@ Voici des avis sur InMotion Hosting : \
 
 (Ce ne sont pas les seuls machine proposé par les fournisseurs, d'autres sont disponible mais celle listé ci-dessus sont suffisante pour le projet)
 
-[1] : https://fr.wikipedia.org/wiki/OVHcloud \
-[2] : https://fr.wikipedia.org/wiki/IONOS_by_1%261
-
 ## - D'autres solutions :
 
-1. Microsoft Azure : L'un des services les plus populaire pour les services clouds. 2ème plus gros service cloud sur le marché après AWS.[1] Microsoft Azure est très complet sur les services qu'il propose. On peut trouver des services pour pleins de besoins différents, la popularité de l'hébergeur fait que pleins de documentations existent pour tous les services qu'il propose.
+1. Microsoft Azure : L'un des services les plus populaire pour les services clouds. 2ème plus gros service cloud sur le marché après AWS.[7] Microsoft Azure est très complet sur les services qu'il propose. On peut trouver des services pour pleins de besoins différents, la popularité de l'hébergeur fait que pleins de documentations existent pour tous les services qu'il propose.
 
 ***Partie à corriger
 Pour notre besoin 4 services peuvent nous être utiles : 
@@ -95,7 +92,7 @@ Pour notre besoin 4 services peuvent nous être utiles :
 - Cluster Service Fabric : Est a l'image de Kubernetes Services, très complexe mais répond à tout nos besoin.
 ***Fin
 
-2. Amazon Web Services : Le plus gros service cloud sur le marché.[1] A l'image de Azure, AWS propose également pleins de services cloud différents, pour pleins de besoins différents. Du fait que ce soit le service cloud le plus utilisé au monde, une grande quantité de documentation est également disponible pour eux.
+2. Amazon Web Services : Le plus gros service cloud sur le marché.[7] A l'image de Azure, AWS propose également pleins de services cloud différents, pour pleins de besoins différents. Du fait que ce soit le service cloud le plus utilisé au monde, une grande quantité de documentation est également disponible pour eux.
 
 ***Partie à corriger
 Pour nos besoins 2 services sont possible avec AWS:
@@ -118,9 +115,7 @@ AWS :
 - EC2 : 0.0047$/heures, 2vCore, 0.5Go Ram, pas de stockage défini, 5Gbit/s
 
 Heroku : 
-- ECO : 5$/mois, 2vCOre, 512Go Ram, pas de stockage défini, pas de rapidité de connexion défini, 1000 heures.
-
-[1]https://fr.statista.com/infographie/17825/parts-de-marche-cloud-infrastructure-par-fournisseur/#:~:text=Selon%20les%20estimations%20du%20Synergy,et%20Google%20Cloud%20(11%20%25).%20Date%20de%20consultation%20:%2004/03/2023
+- ECO : 5$/mois, 2vCore, 512Go Ram, pas de stockage défini, pas de rapidité de connexion défini, 1000 heures.
 
 ----
 
@@ -134,39 +129,50 @@ Comme dis plutôt, je base mes choix d'hébergement sur l'efficacité et la rapi
 
 ## Choix de l'hébergeur : 
 
-Pour la réalisation du projet nous allons choisir de prendre les services de Microsoft Azure. La multitude de services proposés par Azure nous permet de pouvoir gérer, créer et organiser ce projet comme souhaité. Dans le cadre de ce projet il y a plusieurs moyens d'héberger nos conteneurs sur le cloud.
-La raison pour laquelle on choisi Azure est parce que c'est la solution la moins couteuse avec AWS et Heroku, grâce à "Github student developer pack" on a droit à 100$ de crédits gratuit sur Azure. Une autre raison est le fait que le service est très utilisé donc si un on rencontre un problème dans le déploiement des conteneurs on trouvera une solution sur internet. Et pour finir nous préférons utiliser Azure plutôt que AWS car beaucoup plus de services sont proposés par Azure pour le besoin du projet.
-
 ***Partie à corriger
-Pour 
+| Hébergeur | Documentation | Services utilisables | Prix | IaaS ou CaaS |
+|-----------|---------------|----------------------|------|--------------|
+| OVHcloud  |      [x]      |           1          | $    |     IaaS     |
+| Ionos     |      [x]      |           1          | $    |     IaaS     |
+| Hostinger |      [x]      |           1          | $    |     IaaS     |
+| InMotion  |      [x]      |           1          | $$   |     IaaS     |
+| Azure     |      [x]      |           4          | $$$  | IaaS et CaaS |
+| AWS       |      [x]      |           2          | $$$  | IaaS et CaaS |
+| Heroku    |      [x]      |           1          | $    |     CaaS     |
+
+Ce tableau récapitule les point que j'attend d'un hébergeur.
+Si je choisi de prendre un service CaaS alors mon choix se réduit a 3 possibilité qui sont AWS, Azure et Heroku. Mais ce qui sont le plus utilisé et qui possède un grosse quantité de service ce sont AWS et Azure, Azure à un coup d'avance sur AWS car il possède plus de services.
+Le seul point que Azure ne respecte pas dans mes critères c'est le prix, mais un crédit étudiant de 100$ est proposé par github student pack ce qui fait que mes frais sont beaucoup moins élevé en tant qu'étudiant.
+***Fin
 
 
-[1] https://www.redhat.com/fr/topics/cloud-computing/what-is-caas
+[1] 
 
 ----
 
 # Bibliographie
 
-Organisation : Wikipedia. Titre de la page d'accueil : "OVHcloud". Disponible sur : https://fr.wikipedia.org/wiki/OVHcloud. Date de consultation : 04/03/2023
+[1] Wikipedia, [OVHcloud](https://fr.wikipedia.org/wiki/OVHcloud). Date de consultation : 04/03/2023
 
-Organisation : Wikipédia. Titre de la page d'accueil : "IONOS by 1&1". Disponible sur : https://fr.wikipedia.org/wiki/IONOS_by_1%261. Date de consultation : 04/03/2023
+[2] Wikipédia, [IONOS by 1&1](https://fr.wikipedia.org/wiki/IONOS_by_1%261). Date de consultation : 04/03/2023
 
-Organisation : Wikipédia. Titre de la page d'accueil : "Hostinger". Disponible sur : https://en.wikipedia.org/wiki/Hostinger. Date de consultation : 04/03/2023
+[3] Wikipédia, [Hostinger](https://en.wikipedia.org/wiki/Hostinger). Date de consultation : 04/03/2023
 
-Organisation : ICANNWiki. Titre de la page d'accueil : "InMotion Hosting". Disponible sur : https://icannwiki.org/InMotion_Hosting. Date de consultation : 04/03/2023
+[4] ICANNWiki, [InMotion Hosting](https://icannwiki.org/InMotion_Hosting). Date de consultation : 04/03/2023
 
-Auteur : Felicien Rouleau. Titre de la page d'accueil :" Les 7 meilleurs vps 2023 - vps test & comparatif". Disponible sur : 
-https://www.ouest-france.fr/shopping/comparateur/comparatif-des-meilleurs-vps/#:~:text=Quel%20est%20le%20meilleur%20h%C3%A9bergeur,serveur%20priv%C3%A9%20virtuel%20du%20march%C3%A9. Date de consultation : 04/03/2023
+[5] Felicien Rouleau, [Les 7 meilleurs vps 2023 - vps test & comparatif](https://www.ouest-france.fr/shopping/comparateur/comparatif-des-meilleurs-vps/#:~:text=Quel%20est%20le%20meilleur%20h%C3%A9bergeur,serveur%20priv%C3%A9%20virtuel%20du%20march%C3%A9). Date de consultation : 04/03/2023
 
-Auteur : Maxime Aulne. Titre de la page d'accueil : "Meilleur hébergeur web, le comparatif - Mars 2023". Disponible sur : https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850064-1-comparatif-meilleur-hebergeur.html . Date de consultation : 04/03/2023
+[6] Maxime Aulne. [Meilleur hébergeur web, le comparatif - Mars 2023](https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850064-1-comparatif-meilleur-hebergeur.html). Date de consultation : 04/03/2023
 
-Auteur : Tristan Gaudiaut. Titre de la page d'accueil : "Cloud : les géants de la tech se partagent le marché mondiale". Disponible sur : https://fr.statista.com/infographie/17825/parts-de-marche-cloud-infrastructure-par-fournisseur/#:~:text=Selon%20les%20estimations%20du%20Synergy,et%20Google%20Cloud%20(11%20%25). Date de consultation : 04/03/2023
+[7] Tristan Gaudiaut. [Cloud : les géants de la tech se partagent le marché mondiale](https://fr.statista.com/infographie/17825/parts-de-marche-cloud-infrastructure-par-fournisseur/#:~:text=Selon%20les%20estimations%20du%20Synergy,et%20Google%20Cloud%20(11%20%25)). Date de consultation : 04/03/2023
 
-Organisation : Acronis. Titre de la page d'accueil : "What is Azure ? A complete guide". Disponible sur : https://www.acronis.com/en-us/blog/posts/what-is-microsoft-azure/. Date de consultation : 04/03/2023
+[8] Acronis. [What is Azure ? A complete guide](https://www.acronis.com/en-us/blog/posts/what-is-microsoft-azure/). Date de consultation : 04/03/2023
 
-Organisation : Capterra. Titre de la page d'accueil : "Heroku". Disponible sur : https://fr.capterra.be/software/158191/heroku. Date de consultation : 04/03/2023
+[9] Capterra. [Heroku](https://fr.capterra.be/software/158191/heroku). Date de consultation : 04/03/2023
 
-Organisation : Microsoft. Titre de la page d'accueil : "Base de référence de sécurité Azure pour Container Instances".  Disponible sur : https://learn.microsoft.com/fr-fr/security/benchmark/azure/baselines/container-instances-security-baseline. Date de consultation : 04/03/2023
+[10] Microsoft. [Base de référence de sécurité Azure pour Container Instances](https://learn.microsoft.com/fr-fr/security/benchmark/azure/baselines/container-instances-security-baseline). Date de consultation : 04/03/2023
+
+[11] RedHat. [Le CaaS, qu'est-ce que c'est ?](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas). Date de consultation : 13/03/2023
 
 ----
 
