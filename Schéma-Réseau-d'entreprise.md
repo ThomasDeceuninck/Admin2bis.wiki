@@ -48,6 +48,5 @@ Dans notre schéma 4 zone sont représenter.
 
 ### Justification
 
-Docker nous permet de faire des séparation de réseau pour nos différents conteneur. Il faut donc qu'on fasse la séparation de réseau de nos 4 zone, mais la LAN et la SECURED ZONE doivent avoir un réseau sur lequel ils puissent communiquer entre eux car ces 2 zone font partie de l'intranet et que ils seront tout les 2 protégé par le même pare-feu donc on peu faire communiquer ces 2 zone entre eux directement.
-Un volume sera crée dans la zone de notre conteneur car si le conteneur s'arrête alors toute les données seront perdu il nous faut donc de la persistance de données.
+Docker nous permet de faire des séparations de réseaux pour nos différents conteneurs. Il faut donc qu'on fasse la séparation de réseaux de nos 4 zones, mais la LAN et la SECURED ZONE doivent avoir un réseau sur lequel ils puissent communiquer entre eux, car ces 2 zones font partie de l'intranet et que elles seront toutes les 2 protégées par le même pare-feu. Ainsi, on peu faire communiquer ces 2 zones entre elles directement. Un volume sera créé dans la zone de notre conteneur car si le conteneur s'arrête, alors toutes les données seront perdues. Il nous faut donc de la persistance de données.
 
