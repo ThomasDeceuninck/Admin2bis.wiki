@@ -23,7 +23,7 @@ Dans la trusted zone nous mettrons les services qui ne sont utiles que depuis l'
 
 # Infrastructure et hébergement
 
-<img width="811" alt="Capture d’écran 2023-03-09 à 20 52 18" src="https://user-images.githubusercontent.com/115076071/224142692-0c14935e-6f99-4809-870a-439f815dd7b6.png">
+<img width="808" alt="Capture d’écran 2023-03-13 à 12 19 23" src="https://user-images.githubusercontent.com/115076071/224687304-ff6dc684-2886-49d2-9a67-bb8d15257abd.png">
 
 ## Explication
 
@@ -32,8 +32,7 @@ Dans la trusted zone nous mettrons les services qui ne sont utiles que depuis l'
 On peut trouvé 4 réseaux différent dans ce schéma :
 
 - Le premier réseau est le réseau Intranet qui est composé de la LAN et de la SECURED ZONE. Ceux ci sont connecté a un premier firewall qui protège les accès vers l’Intranet.
-- Nous avons ensuite le réseau de la DMZ interne, ce réseau contient la base de donnée. Elle est connecté
-au firewall qui protège les accès vers l’intranet.
+- Nous avons ensuite le réseau de la DMZ interne, ce réseau contient la base de donnée et un volume docker qui contiendra les données de la base de donnée. Elle est connecté au firewall qui protège les accès vers l’intranet.
 - Ensuite nous avons le réseau de la DMZ externe qui est connecté au routeur.
 - Ensuite nous avons le réseau qui se trouve entre le routeur et le firewall qui protège les accès vers l’extérieur.
 
@@ -44,5 +43,11 @@ Dans notre schéma 4 zone sont représenter.
 
 - Nous avons la LAN qui possède de 2 ordinateur, celui du Directeur et de l’Atelier.
 - Nous avons la SECURED ZONE qui possède le serveur web de l’intranet et le serveur DNS de l’intranet.
-- Nous avons la DMZ Interne qui possède la db.
+- Nous avons la DMZ Interne qui possède la db et le volume docker.
 - Nous avons la DMZ Externe qui possède le serveur web www, le serveur web b2b, un serveur mail et un SOA.
+
+### Justification
+
+Docker nous permet de faire des séparation de réseau pour nos différents conteneur. Il faut donc qu'on fasse la séparation de réseau de nos 4 zone, mais la LAN et la SECURED ZONE doivent avoir un réseau sur lequel ils puissent communiquer entre eux car ces 2 zone font partie de l'intranet et que ils seront tout les 2 protégé par le même pare-feu donc on peu faire communiquer ces 2 zone entre eux directement.
+Un volume sera crée dans la zone de notre conteneur car si le conteneur s'arrête alors toute les données seront perdu il nous faut donc de la persistance de données.
+
