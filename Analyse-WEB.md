@@ -12,7 +12,15 @@ Pour cela nous aurons à créer 4 containers:
 
 # Site web
 
-## Comparaisons 
+## critères de comparaisons
+
+- prix/accessibilité. Est ce que le service est il couteux et quelle est sa politique de partage (opensource, propriétaire, location...).
+- documentation. Est ce que le service possède une grande communauté active pouvant fournir des informations, tuto, astuces ou marche à suivre. Cela prend aussi en compte les guides d'utilisations fournis par l'entreprise elle même.
+- personnalisable. Est ce que le service est un bloc "tout fait" ou est ce qu'il y a la possibilité de le modifier selon nos envies. La facilité de personnalisation est aussi prise en compte.
+- Développement durable. Est ce que le service ou bien l'entreprise qui le propose fait preuve ou est engagé dans une politique de développement durable.
+- autre
+
+## solutions sur le marché 
 
 1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows.
 
@@ -21,6 +29,18 @@ Pour cela nous aurons à créer 4 containers:
 3. Nginx : service web également populaire. Il existe depuis 2004. Il est open source et sa dernière version date du 25 octobre 2022.
 
 4. Google web service : service web de Google qui découle d'Apache et qui comprend l'hébergement en plus.
+
+## tableau comparatif entre critères et solutions
+
+service | prix/accessibilité | documentation | personnalisable | Développement durable | autre
+-|-|-|-|-|-
+IIS|essai gratuit puis sur demande|faible|faible|pas d'engagement sur l'avenir et service dérivé non opensource|/
+Apache|gratuit et opensource|élevée|élevé|/|expérience acquise sur ce service
+Nginx|gratuit et opensource|élevée|moyen|/|permet le multithread par rapport à son concurrent direct
+Google web service|payant inclut dans un forfait cloud|faible|faible|engagements promis sur l'avenir mais service dérivé de Apache et non opensource|il est disponible dans un pack de services d'hébergement proposé par google
+
+
+
 
 ## Développement durable
 
@@ -104,3 +124,5 @@ https://buzut.developpez.com/tutoriels/optimisation-nginx/
 https://fr.wikipedia.org/wiki/NGINX
 
 https://rdr-it.com/windows-10-installer-un-serveur-web-iis/
+
+https://www.logiciels.pro/logiciel-saas/microsoft-iis/
