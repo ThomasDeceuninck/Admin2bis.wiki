@@ -5,7 +5,7 @@
    - un site de vente réservée aux revendeurs en PHP, avec une base de données MySQL et dont l'URL est "b2b.woodytoys.be"
    - un site interne également en PHP et avec une db MySQL
 
-# Frontend
+# Site web
 
 ## Comparaisons 
 
