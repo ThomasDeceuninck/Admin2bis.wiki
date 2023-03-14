@@ -1,9 +1,14 @@
 # Analyse du besoin
 
-* On doit fournir un service web qui contient 3 sites fournis par l'entreprise : 
+ On doit fournir un service web qui contient 3 sites fournis par l'entreprise : 
    - un site vitrine statique en HTML/CSS qui a pour URL "www.woodytoys.be"
    - un site de vente réservée aux revendeurs en PHP, avec une base de données MySQL et dont l'URL est "b2b.woodytoys.be"
    - un site interne également en PHP et avec une db MySQL
+
+Pour cela nous aurons à créer 4 containers:
+- 2 containers pouvant faire tourner 1 sites php
+- 1 container pouvant faire tourner et exposer un site en html
+- 1 container ccontenant la base de donnée relatives aux 2 sites php
 
 # Site web
 
