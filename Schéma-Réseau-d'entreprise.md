@@ -1,8 +1,9 @@
 # Schéma des services WoodyToys
 
-![schema woodytoys drawio](https://user-images.githubusercontent.com/73338107/223411369-0b2be61b-1270-449f-a531-5f6bc814415e.png)
+![schema woodytoys drawio](https://user-images.githubusercontent.com/73338107/224989336-dc631873-81f7-4d77-99e4-efb916484456.png)
 
 ## explication
+
 
 ### DMZ 1
 
