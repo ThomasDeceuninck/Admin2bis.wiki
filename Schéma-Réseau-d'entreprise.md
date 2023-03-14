@@ -1,6 +1,6 @@
 # Schéma des services WoodyToys
 
-![schema woodytoys drawio](https://user-images.githubusercontent.com/73338107/224989336-dc631873-81f7-4d77-99e4-efb916484456.png)
+![schema woodytoys drawio](https://user-images.githubusercontent.com/73338107/225013154-cd4ece2b-1d49-4773-a035-fe51abb067ed.png)
 
 ## explication
 
