@@ -117,7 +117,7 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/)
 
-[t](https://www.microsoft.com/fr-fr/sustainability)
+[microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
 
 [t](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
