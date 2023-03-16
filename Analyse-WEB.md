@@ -121,7 +121,7 @@ Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-conso
 
 Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
-[t](https://fr.wikipedia.org/wiki/NGINX)
+30 juin 2021 [wiki nginx](https://fr.wikipedia.org/wiki/NGINX)
 
 [t](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
