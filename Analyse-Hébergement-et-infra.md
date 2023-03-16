@@ -10,7 +10,7 @@ De quoi sera composée cette infrastructure :
 - DMZ, cette zone sera accessible depuis l'extérieur par les clients et par les employés depuis l'intérieur de l'entreprise. Pour cela il faut configurer une adresse IP publique à la DMZ et configurer une règle pare-feu. Ce service se trouvera également sur le serveur cloud.
 - Le client nous demande également une base de données pour ces sites web. Il faudrait donc pouvoir isoler cette base de données de la zone interne et de la DMZ. Pour cela, on créera une seconde DMZ à laquelle seuls les serveurs web auront accès.
 - Afin de faire communiquer nos différents réseaux entre eux, il faudrait pouvoir configurer un routeur qui ferait le pont entre la DMZ et la zone interne.
-- Pour sécuriser toute cette infrastructure, on doit pouvoir sécuriser tout cela avec des pares-feux ; il en faudrait au minimum 3. Le premier sera utilisé pour sécuriser l’ensemble de l’infrastructure. C’est dans ce premier que se fera la publication de port. Le second pare-feu protégera les accès à la zone internet. Enfin, le dernier protégera uniquement la seconde DMZ dans laquelle se trouvera donc la base de données.
+- Pour sécuriser toute cette infrastructure, on doit pouvoir sécuriser tout cela avec des pares-feux ; il en faudrait au minimum 2. Le premier sera utilisé pour sécuriser l’ensemble de l’infrastructure. C’est dans ce premier que se fera la publication de port. Le second pare-feu protégera les accès à la zone internet et à la seconde DMZ dans laquelle se trouvera donc la base de données.
 
 ## Architecture
 
@@ -127,7 +127,11 @@ Pour notre projet, on utilisera un service CaaS tel que ACI ou EC2. Ce sont des 
 | AWS       |      [x]      |           2          | $$$  | IaaS et CaaS |
 | Heroku    |      [x]      |           1          | $    |     CaaS     |
 
-Ce tableau récapitule les points que j'attends d'un hébergeur. Si je choisis de prendre un service CaaS, alors mon choix se réduit à 3 possibilités, qui sont AWS, Azure et Heroku. Mais ceux qui sont le plus utilisés et qui possèdent une grosse quantité de services sont AWS et Azure. Azure a un coup d'avance sur AWS car il possède plus de services. Le seul point qu’Azure ne respecte pas dans mes critères est le prix, mais un crédit étudiant de 100$ est proposé par github student pack ce qui fait que mes frais sont beaucoup moins élevés en tant qu'étudiant.
+Ce tableau récapitule les points que j'attends d'un hébergeur. Si je choisis de prendre un service CaaS, alors mon choix se réduit à 3 possibilités, qui sont AWS, Azure et Heroku.
+
+En tant qu'élève, je pense qu'ACI est un bon choix pour ce projet, car Microsoft nous permet d'intégrer plusieurs de ses services. Ainsi, je pourrais créer mes propres conteneurs et les séparer dans des subnets VNET pour isoler et sécuriser mes réseaux. AWS et Heroku ne proposent pas de service de ce genre.
+
+Cependant, le choix idéal pour Woodytoys aurait été un service IaaS, plus adapté à ses besoins. Le seul inconvénient de ce service est que la sécurité doit être gérée manuellement pour tous les réseaux de conteneurs, et l'entreprise devrait assurer une maintenance constante de son infrastructure car elle ne serait plus gérée par Microsoft. Le service IaaS aurait été beaucoup moins coûteux pour l'entreprise.
 
 ----
 
