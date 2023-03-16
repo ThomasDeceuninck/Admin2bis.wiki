@@ -22,11 +22,11 @@ Pour cela nous aurons à créer 4 containers:
 
 ## solutions sur le marché 
 
-1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows.
+1. IIS : service web de Microsoft, disponible uniquement sur des serveurs Windows. [8]
 
-2. Apache : service web très populaire (59% des sites francais tournent dessus). Il existe depuis 1995. Il est open source et sa dernière version date du 17 janvier 2023.
+2. Apache : service web très populaire (59% des sites francais tournent dessus). Il existe depuis 1995. Il est open source et sa dernière version date du 17 janvier 2023. [1]
 
-3. Nginx : service web également populaire. Il existe depuis 2004. Il est open source et sa dernière version date du 25 octobre 2022.
+3. Nginx : service web également populaire. Il existe depuis 2004. Il est open source et sa dernière version date du 25 octobre 2022. [6][7]
 
 4. Google web service : service web de Google qui découle d'Apache et qui comprend l'hébergement en plus.
 
@@ -58,7 +58,7 @@ Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais
 
 ### 4. L'aspect écologique: 
 
-Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/). Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability). 
+Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable [4]. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/) [3]. Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability) [5]. 
 
 
 
@@ -103,7 +103,7 @@ Nous listons également ci-dessous quelques raisons de pourquoi les autres solut
 
 # Bases de données
 
-nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormément de choix d'implémentation différentes. une solution à été trouvée [ici ](https://hub.docker.com/_/mysql) 
+nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormément de choix d'implémentation différentes. une solution à été trouvée [ici ](https://hub.docker.com/_/mysql) [2] 
 
 # bibliographie
 
@@ -125,4 +125,3 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 [8] équipe de RDR-IT [Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
-[9] [Microsoft IIS : Avis, Prix, Présentation et Alternatives](https://www.logiciels.pro/logiciel-saas/microsoft-iis/)
