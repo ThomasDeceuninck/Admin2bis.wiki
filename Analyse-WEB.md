@@ -107,21 +107,21 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 # bibliographie
 
-### 24/02/2023
+### consulté le 24/02/2023
 
-9 février 2023 [page wiki apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+9 février 2023 [page wikipedia apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
 2023 - site officiel de docker [page de création de container mysql](https://hub.docker.com/_/mysql)
 
-[google sustainability](https://sustainability.google/intl/fr/commitments/)
+équipe officielle google [google sustainability](https://sustainability.google/intl/fr/commitments/)
 
 Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/)
 
-[microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
+site officiel microsoft [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
 
 Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
-30 juin 2021 [wiki nginx](https://fr.wikipedia.org/wiki/NGINX)
+30 juin 2021 [wikipedia nginx](https://fr.wikipedia.org/wiki/NGINX)
 
 [Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
