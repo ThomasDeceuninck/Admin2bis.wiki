@@ -109,7 +109,7 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 ### 24/02/2023
 
-[page wiki apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+9 février 2023 [page wiki apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
 [page de création de container mysql](https://hub.docker.com/_/mysql)
 
