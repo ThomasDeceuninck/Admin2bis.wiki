@@ -117,12 +117,12 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 9 septembre 2009 - Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/)
 
-site officiel microsoft [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
+équipe officielle microsoft [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
 
 3 décembre 2017 - Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
 30 juin 2021 - [wikipedia nginx](https://fr.wikipedia.org/wiki/NGINX)
 
-[Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
+équipe de RDR-IT [Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
 [Microsoft IIS : Avis, Prix, Présentation et Alternatives](https://www.logiciels.pro/logiciel-saas/microsoft-iis/)
