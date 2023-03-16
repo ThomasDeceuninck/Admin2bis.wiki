@@ -65,8 +65,7 @@ Sur ce point nous pourront parler de consommation pour tenter de choisir la moin
 
 ## Choix et justifications
 
-Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence et colle avec nos valeurs de développement durable; il est compatible avec UNIX (donc linux) donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. Pour terminer, ce choix a été fait car nous nous sommes déjà familiarisé avec Apache durant le quadri 1 ou l'année passée. 
-
+Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence et colle avec nos valeurs de développement durable; il est compatible avec UNIX (donc linux) donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. 
 ## Critères de refus
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
