@@ -24,7 +24,7 @@ Dans la trusted zone nous mettrons les services qui ne sont utiles que depuis l'
 
 # Infrastructure et hébergement
 
-<img width="808" alt="Capture d’écran 2023-03-13 à 12 19 23" src="https://user-images.githubusercontent.com/115076071/224687304-ff6dc684-2886-49d2-9a67-bb8d15257abd.png">
+<img width="798" alt="image" src="https://user-images.githubusercontent.com/115076071/225620656-79b04c84-8151-4617-89e1-e0e61375c039.png">
 
 ## Explication
 
