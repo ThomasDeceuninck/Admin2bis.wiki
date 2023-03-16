@@ -109,20 +109,20 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 ### 24/02/2023
 
-https://fr.wikipedia.org/wiki/Apache_HTTP_Server
+[page wiki apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
-https://hub.docker.com/_/mysql
+[page de création de container mysql](https://hub.docker.com/_/mysql)
 
-https://sustainability.google/intl/fr/commitments/
+[test](https://sustainability.google/intl/fr/commitments/)
 
-https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/
+[test](https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/)
 
-https://www.microsoft.com/fr-fr/sustainability
+[t](https://www.microsoft.com/fr-fr/sustainability)
 
-https://buzut.developpez.com/tutoriels/optimisation-nginx/
+[t](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
-https://fr.wikipedia.org/wiki/NGINX
+[t](https://fr.wikipedia.org/wiki/NGINX)
 
-https://rdr-it.com/windows-10-installer-un-serveur-web-iis/
+[t](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
-https://www.logiciels.pro/logiciel-saas/microsoft-iis/
+[t](https://www.logiciels.pro/logiciel-saas/microsoft-iis/)
