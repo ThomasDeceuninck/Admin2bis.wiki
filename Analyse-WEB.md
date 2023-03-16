@@ -109,7 +109,7 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 ### consulté le 24/02/2023
 
-9 février 2023 [page wikipedia apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+9 février 2023 - [page wikipedia apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
 
 2023 - site officiel de docker [page de création de container mysql](https://hub.docker.com/_/mysql)
 
@@ -119,9 +119,9 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 site officiel microsoft [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
 
-Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
+3 décembre 2017 - Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
-30 juin 2021 [wikipedia nginx](https://fr.wikipedia.org/wiki/NGINX)
+30 juin 2021 - [wikipedia nginx](https://fr.wikipedia.org/wiki/NGINX)
 
 [Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
 
