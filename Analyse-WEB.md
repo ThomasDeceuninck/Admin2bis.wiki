@@ -119,7 +119,7 @@ Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-conso
 
 [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
 
-[t](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
+Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
 
 [t](https://fr.wikipedia.org/wiki/NGINX)
 
