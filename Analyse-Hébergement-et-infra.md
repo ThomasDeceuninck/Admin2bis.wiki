@@ -129,9 +129,11 @@ Pour notre projet, on utilisera un service CaaS tel que ACI ou EC2. Ce sont des 
 
 Ce tableau récapitule les points que j'attends d'un hébergeur. Si je choisis de prendre un service CaaS, alors mon choix se réduit à 3 possibilités, qui sont AWS, Azure et Heroku.
 
-En tant qu'élève, je pense qu'ACI est un bon choix pour ce projet, car Microsoft nous permet d'intégrer plusieurs de ses services. Ainsi, je pourrais créer mes propres conteneurs et les séparer dans des subnets VNET pour isoler et sécuriser mes réseaux. AWS et Heroku ne proposent pas de service de ce genre.
+En tant qu'élève, je pense qu'ACI est un bon choix pour ce projet car Microsoft nous permet d'intégrer plusieurs de ses services. Ainsi, je pourrais créer mes propres conteneurs et les séparer dans des sous-réseaux VNET pour isoler et sécuriser mes réseaux. Je ne peux pas avoir de persistance de données avec ACI, mais des services alternatifs de volumes de données peuvent être utilisés à cet effet. Pour mes pare-feu, je peux utiliser Azure Firewall qui peut répondre à mes besoins, je peux également conteneuriser mes pare-feu. Pour résumer, mes zones seront créées avec VNET, mes données pour la base de données pourront être stockées dans un volume de données, et pour finir, mes pare-feu pourront être soit conteneurisés soit on peut utiliser Azure Firewall. En définitive, Azure peut répondre à toutes les attentes que l'entreprise a besoin pour monter cette infrastructure.
 
 Cependant, le choix idéal pour Woodytoys aurait été un service IaaS, plus adapté à ses besoins. Le seul inconvénient de ce service est que la sécurité doit être gérée manuellement pour tous les réseaux de conteneurs, et l'entreprise devrait assurer une maintenance constante de son infrastructure car elle ne serait plus gérée par Microsoft. Le service IaaS aurait été beaucoup moins coûteux pour l'entreprise.
+
+Une des raisons pour lesquels je choisi Azure est que ce service sera moins couteux pour moi qu'un service IaaS.
 
 ----
 
