@@ -8,6 +8,7 @@
 * [[Schéma Réseau d'entreprise]]
 
 # Déploiements
+* [[Documentation Hébergement]]
 * [[Déploiement DNS interne]]
 * [[Déploiement WEB]]
 * [[Déploiement MAIL]]
