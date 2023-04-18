@@ -1,3 +1,101 @@
 # B2B
-# Web internal
-# Web external
+
+## création du service
+
+Tout d'abord nous commençons par créer un container à partir de notre image dockerfile pour lequel nous allons exposer son port 80 au port 8080 de sa machine hôte et finir par le lancer.
+
+```
+docker build -t web_b2b .
+docker run -d --name web_b2b -p 8080:80 web_b2b
+```
+Ce dockerfile ci-dessous permet plusieurs choses:
+
+- D'installer tout les packages nécessaires au bon fonctionnement du service à savoir le plus important Apache2.
+- Copier notre fichier de configuration personnalisé à la place de celui par défaut ainsi que notre page web en php.
+- ainsi que exposer le container au port 80 pour récupérer les requêtes par TCP.
+
+```
+FROM ubuntu/apache2
+
+ARG DEBIAN_FRONTEND=noninteractive
+RUN apt-get update
+RUN apt-get -y install systemd
+RUN apt-get -y install apache2 
+RUN apt-get -y install apache2 apache2-utils 
+RUN apt-get -y install php
+RUN apt-get -y install php-common php-mysql php-xml php-xmlrpc php-curl php-gd php-imagick php-cli php-dev php-imap php-mbstring php-opcache php-soap php-zip php-redis php-intl
+RUN apt-get -y install libapache2-mod-php
+RUN apt-get -y install vim nano
+RUN apt-get -y install net-tools
+RUN apt-get -y install iputils-ping
+
+COPY apache2.conf /etc/apache2/
+COPY ping.php /var/www/html/
+COPY b2b_index.php /var/www/html/
+
+EXPOSE 80/tcp
+```
+Ceci est le fichier de configuration par défaut que nous n'avons pas modifié.
+
+```
+Listen 80
+ServerName www.woodytoys.lab
+
+IncludeOptional mods-enabled/*.load
+IncludeOptional mods-enabled/*.conf
+
+ErrorLog /var/log/apache2/error.log
+LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" combin>
+CustomLog /var/log/apache2/access.log combined
+LogLevel debug
+```
+
+## Web internal and external
+
+le processus est exactement le même à la différence du nom des pages web et du nom du container.
+
+# Base de données
+
+Tout d'abord nous commençons par créer un container à partir de notre image dockerfile avec les commandes ci-dessous.
+```
+docker build -t db .
+docker run -d --mount source=v_db,target=/var/mysql --name db db
+docker exec -ti db /bin/bash
+```
+Le dockerfile ci-dessous permet plusieurs choses:
+
+- Utiliser l'image de base de mysql.
+- Lancer la base de données.
+- Passer les variable d'environement en argument pour la ligne de commande.
+- Crée une variable d'environement pour le mot de passe de la db.
+- copier notre script de création de la base de donnée.
+
+
+
+```
+#Utiliser l'image de base de mysql
+FROM mysql:latest
+
+#Lancer la base de données
+RUN chown -R mysql:root /var/lib/mysql/
+
+#Passer les variable d'environement en argument pour la ligne de commande
+#ARG MYSQL_DATABASE
+#ARG MYSQL_USER
+#ARG MYSQL_PASSWORD
+#ARG MYSQL_ROOT_PASSWORD
+
+#Crée une variable d'environement pour le mot de passe de la db
+ENV MYSQL_DATABASE=test
+ENV MYSQL_USER=user
+ENV MYSQL_PASSWORD=user123
+ENV MYSQL_ROOT_PASSWORD=admin
+
+COPY setup.sql /mysql/setup.sql
+```
+Cependant nous n'avons pas réussi à créer notre base de donnée via notre dockerfile, c'est pourquoi nous avons fini de le faire nous même en suivant ces lignes de commandes en dessous qui vont prendre notre script sql et l'exécuter.
+```
+cd /mysql
+mysql -u root -p 
+source setup.sql
+```
