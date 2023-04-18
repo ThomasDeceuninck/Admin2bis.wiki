@@ -2,7 +2,14 @@
 
 ### mise en place du container resolver
 
-Pour créer notre resolver, nous avons lancé notre image correspondante dans notre container. Cette image permet plusieurs choses à savoir:
+Pour conmmencer, nous avons créé notre container dans Docker grâce aux lignes suivantes 
+
+```
+docker build -t resolver .
+docker run -d --name resolver resolver
+```
+
+Ensuite pour créer notre resolver, nous avons lancé notre image correspondante dans notre container. Cette image permet plusieurs choses à savoir:
 
 - mettre à jour/installer les outils (Bind9, nano, vi) et créer le fichier nécessaire afin d'accueillir notre fichier de configuration personnalisé.
 - copier le fichier de configuration personnalisé décrit ci-dessous et le mettre à la place de celui par défaut.
@@ -95,3 +102,5 @@ zone "0.17.172.in-addr.arpa" IN {
 ``` 
 
 # SOA
+
+### 
