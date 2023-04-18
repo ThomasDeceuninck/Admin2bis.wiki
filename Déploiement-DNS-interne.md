@@ -35,14 +35,11 @@ CMD ["/usr/sbin/named","-g"]
 
 ### fichier de configuration
 
-Le fichier de configuration personnalisé named.conf à pour objectif de rediriger les requêtes des différents acteurs vers les bons services. Nous avons déclaré plusieurs zones différentes à savoir:
-- à la réception d'une requête "localhost" qu'il redirige vers le fichier vers le fichier DB car ces requêtes seront faites en interne.
-- la zone "woodytoys.lab" qu'il redirige vers l'adresse IP correspondante à notre container web correspondant.
-- la zone "127.in-addr.arpa"
-- la zone "0.17.172.in-addr.arpa"
-- et enfin la zone par défaut "."
+Le fichier de configuration personnalisé named.conf à pour objectif de rediriger les requêtes des différents acteurs vers les bons services. Nous avons déclaré plusieurs zones différentes en plus de celles présentes par défaut à savoir:
+- la zone "woodytoys.lab" qu'il redirige vers l'adresse IP correspondante à notre container soa correspondant.
+- la zone "0.17.172.in-addr.arpa" qui à la même redirection que la précédente zone mais avec du reverse.
 
-Nous avons également défini quelques options comme par exemple le fait qu'on récupère les requêtes sur le port 53 du container ou même de quelles addresses ip nous écoutons les requêtes.
+Nous avons également défini quelques options comme par exemple le fait qu'on récupère les requêtes sur le port 53 du container ou même de quelles addresses ip nous écoutons les requêtes avec l'allow-recursion.
 
 ```
 options {
