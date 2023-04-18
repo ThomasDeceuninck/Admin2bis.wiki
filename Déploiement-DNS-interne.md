@@ -2,7 +2,7 @@
 
 ### mise en place du container resolver
 
-Pour conmmencer, nous avons créé notre container dans Docker grâce aux lignes suivantes 
+Pour conmmencer, nous avons créé notre container et l'avons lancé dans Docker grâce aux lignes suivantes 
 
 ```
 docker build -t resolver .
