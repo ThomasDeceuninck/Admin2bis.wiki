@@ -1,3 +1,5 @@
+# resolver
+
 ### mise en place du container resolver
 
 Pour créer notre resolver, nous avons lancé notre image correspondante dans notre container. Cette image permet plusieurs choses à savoir:
@@ -91,3 +93,5 @@ zone "0.17.172.in-addr.arpa" IN {
         forward only;
 };
 ``` 
+
+# SOA
