@@ -1,6 +1,6 @@
 # resolver
 
-### mise en place du container resolver
+## mise en place du container resolver
 
 Pour conmmencer, nous avons créé notre container et l'avons lancé dans Docker grâce aux lignes suivantes 
 
@@ -42,7 +42,7 @@ EXPOSE 53/udp
 CMD ["/usr/sbin/named","-g"]
 ```
 
-### fichier de configuration
+## fichier de configuration
 
 Le fichier de configuration personnalisé named.conf à pour objectif de rediriger les requêtes des différents acteurs vers les bons services. Nous avons déclaré plusieurs zones différentes en plus de celles présentes par défaut à savoir:
 - la zone "woodytoys.lab" qu'il redirige vers l'adresse IP correspondante à notre container soa correspondant.
@@ -103,4 +103,156 @@ zone "0.17.172.in-addr.arpa" IN {
 
 # SOA
 
-### lancement du container 
+## lancement du container soa
+
+comme pour le resolver nous créons et lançons le soa grâce à ces commandes:
+
+```
+docker build -t soa .
+docker run -d --name soa soa
+```
+
+Ensuite nous lancons notre image dockerfile pour afin d'y créer notre service. Ce script fort similaire à celui du resolver (car utilisation du même service) permet:
+
+- mettre à jour/installer les outils (Bind9, nano, vi) et créer le fichier nécessaire afin d'accueillir nos fichiers de configurations personnalisés.
+- copier les fichiers de configurations personnalisés décrit ci-dessous et les mettre à la place de ceux par défaut.
+- ouvrir les ports 53 du container afin de faire passer les packets udp et tcp.
+- lancer Bind9 afin de mettre en service notre container.
+
+```
+#Image bind9
+FROM ubuntu/bind9
+
+#Récupéré et mettre à jour les fichers de configurations
+RUN apt-get update && apt-get install -y bind9
+
+#Copier les fichier dns dans etc/bind
+COPY named.conf /etc/bind/
+COPY woodytoys.lab /etc/bind/
+COPY reverse.lab /etc/bind/
+
+#Crée le dossier /var/log/named
+RUN mkdir /var/log/named
+
+#Installer nano et vim
+RUN apt-get install vim nano -y
+#RUN apt install dig -y
+
+#Ouvrir le port 53 avec tcp et udp
+EXPOSE 53/tcp
+EXPOSE 53/udp
+
+#Lancer le service bind9
+CMD ["/usr/sbin/named","-g"]
+
+```
+
+## fichiers de configurations
+
+nous avons 3 fichiers de configurations:
+- named.conf qui renvoie les requêtes vers les bons fichiers comme le faisait le resolver sauf que ce sont des fichiers internes.
+- woodytoys.lab qui possède toutes les redirections des noms de domaines vers les bonnes adresses IP.
+- reverse.lab qui fait l inverse du fichier woodytoys.lab à savoir donner les adresses vers les noms de domaines appropriés.
+
+### named.conf
+
+```
+options {
+        directory "/var/cache/bind";
+
+        allow-query {
+                172.17.0.0/16;
+                127.0.0.1;
+        };
+
+        allow-recursion {
+                none;
+        };
+        recursion no;
+
+        // Configure the IPs to listen on here.
+        listen-on port 53 { any; };
+        listen-on-v6 { none; };
+
+        pid-file "/var/run/named/named.pid";
+        allow-transfer { none;};
+
+};
+
+zone "." IN {
+        type hint;
+        file "/usr/share/dns/root.hints";
+};
+
+zone "localhost" IN {
+        type master;
+        file "db.local";
+        allow-update { none; };
+        notify no;
+};
+
+zone "127.in-addr.arpa" IN {
+        type master;
+        file "db.127";
+        allow-update { none; };
+        notify no;
+};
+
+zone "woodytoys.lab" IN {
+        type master;
+        file "/etc/bind/woodytoys.lab";
+        allow-update { none;};
+        notify no;
+};
+
+zone "0.17.172.in-addr.arpa" IN {
+        type master;
+        file "/etc/bind/reverse.lab";
+        allow-update {none;};
+
+};
+```
+
+### woodytoys.lab
+
+```
+$ORIGIN woodytoys.lab.
+$TTL 86400
+@     IN     SOA    soa.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                    2001062501 ; serial
+                    21600      ; refresh after 6 hours
+                    3600       ; retry after 1 hour
+                    604800     ; expire after 1 week
+                    86400 )    ; minimum TTL of 1 day
+
+      IN     NS     soa.woodytoys.lab.
+
+      IN     MX     10     mail.woodytoys.lab.
+
+resolv          IN     A       172.17.0.2
+soa             IN     A       172.17.0.3
+www             IN     A       172.17.0.4
+mail            IN     A       172.17.0.5
+db              IN     A       172.17.0.6
+```
+### reverse.lab
+
+```
+$ORIGIN 0.17.172.in-addr.arpa.
+$TTL 86400
+@     IN     SOA    soa.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                    2001062501 ; serial
+                    21600      ; refresh after 6 hours
+                    3600       ; retry after 1 hour
+                    604800     ; expire after 1 week
+                    86400 )    ; minimum TTL of 1 day
+
+        IN      NS      soa.woodytoys.lab.
+
+2       IN      PTR     resolv.woodytoys.lab.
+3       IN      PTR     soa.woodytoys.lab.
+4       IN      PTR     www.woodytoys.lab.
+5       IN      PTR     mail.woodytoys.lab.
+6       IN      PTR     db.woodytoys.lab.
+
+```
