@@ -2,14 +2,14 @@
 
 ## mise en place du container resolver
 
-Pour conmmencer, nous avons créé notre container et l'avons lancé dans Docker grâce aux lignes suivantes 
+Pour commencer, nous avons créé notre container à partir de l'image correspondante et l'avons lancé dans Docker grâce aux lignes suivantes:
 
 ```
 docker build -t resolver .
 docker run -d --name resolver resolver
 ```
 
-Ensuite pour créer notre resolver, nous avons lancé notre image correspondante dans notre container. Cette image permet plusieurs choses à savoir:
+Cette image nous permet de faire plusieurs choses à savoir:
 
 - mettre à jour/installer les outils (Bind9, nano, vi) et créer le fichier nécessaire afin d'accueillir notre fichier de configuration personnalisé.
 - copier le fichier de configuration personnalisé décrit ci-dessous et le mettre à la place de celui par défaut.
@@ -105,14 +105,14 @@ zone "0.17.172.in-addr.arpa" IN {
 
 ## lancement du container soa
 
-comme pour le resolver nous créons et lançons le soa grâce à ces commandes:
+comme pour le resolver nous créons le container basé sur l'image soa et le lançons grâce à ces commandes:
 
 ```
 docker build -t soa .
 docker run -d --name soa soa
 ```
 
-Ensuite nous lancons notre image dockerfile pour afin d'y créer notre service. Ce script fort similaire à celui du resolver (car utilisation du même service) permet:
+Ce dockerfile fort similaire à celui du resolver (car utilisation du même service) permet:
 
 - mettre à jour/installer les outils (Bind9, nano, vi) et créer le fichier nécessaire afin d'accueillir nos fichiers de configurations personnalisés.
 - copier les fichiers de configurations personnalisés décrit ci-dessous et les mettre à la place de ceux par défaut.
