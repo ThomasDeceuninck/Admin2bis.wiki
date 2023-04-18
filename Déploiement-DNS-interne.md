@@ -156,6 +156,12 @@ nous avons 3 fichiers de configurations:
 
 ### named.conf
 
+Nous avons rajouté 2 zones à ce script à savoir:
+- la zone "woodytoys.lab" qui renvoie vers le fichier soa normal.
+- la zone "reverse.lab" qui renvoie vers le fichier soa reverse.
+
+Nous n'autorisons pas les récursions parce que ce n'est pas un resolver en revanche nous acceptons les requêtes simples venant du réseau. Nous ouvrons la communication via le port 53 tcp/udp.
+
 ```
 options {
         directory "/var/cache/bind";
@@ -215,6 +221,8 @@ zone "0.17.172.in-addr.arpa" IN {
 
 ### woodytoys.lab
 
+Ici nous détaillons les différentes adresses liées aux noms de domaines contenus dans les requêtes pouvant être consulté et permettant de rediriger les requêtes vers les bonnes adresses IP (A) en fonction du nom du sous-domaine entré. On spécifie aussi le Name Server (NS) final de chute du service (soa.woodytoys.lab.) ainsi que le mail (MX) (mail.woodytoys.lab.).
+
 ```
 $ORIGIN woodytoys.lab.
 $TTL 86400
@@ -236,6 +244,8 @@ mail            IN     A       172.17.0.5
 db              IN     A       172.17.0.6
 ```
 ### reverse.lab
+
+Ici se situe le même fichier que ci-dessus à l'exception qu'on s'occupe des requêtes reverses (PTR).
 
 ```
 $ORIGIN 0.17.172.in-addr.arpa.
