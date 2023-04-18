@@ -1,2 +1,3 @@
-# Marche à suivre
-# Déploiement sites externes
+# B2B
+# Web internal
+# Web external
