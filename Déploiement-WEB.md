@@ -156,5 +156,11 @@ dans le fichier "error_log", se trouvant à la racine d'Apache, sont consignées
 
 ### erreurs liées aux requêtes 
 
-Il est possible d'activé une fonctionnalité qui permet de d'archiver les requêtes faites à notre service web et de les trié par ID. Cela permet de détecter directement si certaines requêtes posent problème.
+Il est possible d'activé une fonctionnalité qui permet de d'archiver les requêtes faites à notre service web et de les trié par ID. Cela permet de détecter directement si certaines requêtes posent problème. Ont peux l'activer via les commandes ci-dessous
+
+```
+LoadModule log_forensic_module modules/mod_log_forensic.so
+LoadModule unique_id_module modules/mod_unique_id.so
+ForensicLog logs/forensic_log
+```
 
