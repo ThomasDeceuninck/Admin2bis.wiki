@@ -129,3 +129,9 @@ CREATE USER 'userinternal'@'%' IDENTIFIED BY '****';
  
 GRANT ALL PRIVILEGES ON internal.* TO 'userinternal'@'%';
 ```
+
+# Maintenance
+
+## ajout d'une table ou d'un utilisateur
+
+## troubleshooting
