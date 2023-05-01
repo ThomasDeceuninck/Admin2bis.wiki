@@ -279,5 +279,10 @@ ensuite rajouter la ligne composée de l'extension (sous-domaine), IN, PTR, et l
 ```
 extension          IN     A       172.17.0.IP
 ```
+faire pareil avec le fichier reverse.lab
+```
+nano /etc/bind/reverse.lab
+```
+
 
 ## erreurs fréquentes et solutions (troubleshooting)
