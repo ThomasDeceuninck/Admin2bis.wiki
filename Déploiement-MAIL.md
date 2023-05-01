@@ -133,9 +133,9 @@ Si vous rencontrez des erreurs pendant votre déploiement de votre conteneur web
 
 vous pouvez également regarder les logs du conteneur mail : 
 
-- docker logs <le nom de votre conteneur>
+- docker logs "le nom de votre conteneur"
 
 parfois les ports de votre conteneur mail ne sont pas ouvert, tester l'ouverture des ports avec telnet comme ceci : 
 
-- telnet <adresse ip de votre conteneur> <port que vous voulez joindre>
+- telnet "adresse ip de votre conteneur" "port que vous voulez joindre"
 - exemple : telnet 10.0.0.1 143
