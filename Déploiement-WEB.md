@@ -99,7 +99,7 @@ cd /mysql
 mysql -u root -p 
 source setup.sql
 ```
-Ce fichier setup.sql est le script qui permet de créer la base de donnée selon ce à quoi elle doit ressembler en prenant en compte la création des tables, des untilisateurs et leurs permissions.
+Ce fichier setup.sql est le script qui permet de créer la base de donnée selon ce à quoi elle doit ressembler en prenant en compte la création des tables, des utilisateurs et leurs permissions.
 ```
 -- MySQL dump 10.13  Distrib 8.0.26, for Linux (x86_64)
 -- DROP TABLE IF EXISTS `Customers`;
