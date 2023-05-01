@@ -288,5 +288,31 @@ ensuite rajouter la ligne composée de l'adresse IP, IN, PTR, et l'extension sui
 IP       IN      PTR     extension.woodytoys.lab.
 ```
 
+si on a besoin d'ajouter une nouvelle zone, il va falloir ajouter cela dans le fichier "named.conf" du SOA et du DNS : 
+
+```
+SOA :
+zone "la nouvelle zone" IN {
+    type master;
+    file "le chemin de votre fichier";
+    allow-update { none;};
+    notify no;
+};
+
+RESOLVER :
+zone "la nouvelle zone" IN {
+    type forward;
+    forwarders{l'adresse ip de votre conteneur SOA};
+    forward only;
+};
+```
 
 ## erreurs fréquentes et solutions (troubleshooting)
+
+Une erreur fréquente est qu'un "dig" vers un nom de domaine n'aboutit pas (aucune réponse renvoyée). Dès lors, il faut aller vérifier le fichier de configuration et le fichier de zone avec les outils suivants :
+
+* named-checkzone : vérifie l'encodage des zones (si la zone existe) [Linux DIE Man](https://linux.die.net/man/8/named-checkzone)
+* named-checkconf : vérifie le fichier de configuration [Linux DIE Man](https://linux.die.net/man/8/named-checkconf)
+
+Une bonne aide pour le troubleshooting est d'aller vérifier le fichier de logs des conteneurs en tapant la commande suivante : 
+* docker logs <le nom du conteneur>
