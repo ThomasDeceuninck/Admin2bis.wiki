@@ -163,4 +163,8 @@ LoadModule log_forensic_module modules/mod_log_forensic.so
 LoadModule unique_id_module modules/mod_unique_id.so
 ForensicLog logs/forensic_log
 ```
+et l'utiliser grace à 
+```
+check_forensic <log_file>
+```
 
