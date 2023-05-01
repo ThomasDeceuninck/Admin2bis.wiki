@@ -168,3 +168,7 @@ et l'utiliser grace à
 check_forensic <log_file>
 ```
 
+### en cas de panne 
+
+En cas de panne du serveur, il est possible de consigner toutes les infos liées à ces dernières ainsi que la requête à l'origine via le module mod_whatkilledus
+
