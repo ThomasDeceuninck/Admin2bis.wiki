@@ -154,3 +154,7 @@ apt-get update
 
 dans le fichier "error_log", se trouvant à la racine d'Apache, sont consignées toutes les erreurs passées lors des lancements, arrêts involontaires, ou autre lorsque le service est up. Un bon réflexe est d'y jeter un coup d'oeil afin d'aider à cerner un éventuel problème avec notre service.
 
+### erreurs liées aux requêtes 
+
+Il est possible d'activé une fonctionnalité qui permet de d'archiver les requêtes faites à notre service web et de les trié par ID. Cela permet de détecter directement si certaines requêtes posent problème.
+
