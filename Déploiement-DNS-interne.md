@@ -275,13 +275,17 @@ Dans le cas où un service supplémentaire est créé (autre site dans une autre
 ```
 nano /etc/bind/woodytoys.lab
 ```
-ensuite rajouter la ligne composée de l'extension (sous-domaine), IN, PTR, et l'adresse IP du nouveau container. 
+ensuite rajouter la ligne composée de l'extension (sous-domaine), IN, A, et l'adresse IP du nouveau container. 
 ```
 extension          IN     A       172.17.0.IP
 ```
 faire pareil avec le fichier reverse.lab
 ```
 nano /etc/bind/reverse.lab
+```
+ensuite rajouter la ligne composée de l'adresse IP, IN, PTR, et l'extension suivi du domaine. 
+```
+IP       IN      PTR     extension.woodytoys.lab.
 ```
 
 
