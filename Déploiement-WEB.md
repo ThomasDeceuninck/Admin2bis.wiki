@@ -86,10 +86,10 @@ RUN chown -R mysql:root /var/lib/mysql/
 #ARG MYSQL_ROOT_PASSWORD
 
 #Crée une variable d'environement pour le mot de passe de la db
-ENV MYSQL_DATABASE=test
-ENV MYSQL_USER=user
-ENV MYSQL_PASSWORD=user123
-ENV MYSQL_ROOT_PASSWORD=admin
+ENV MYSQL_DATABASE=****
+ENV MYSQL_USER=****
+ENV MYSQL_PASSWORD=****
+ENV MYSQL_ROOT_PASSWORD=****
 
 COPY setup.sql /mysql/setup.sql
 ```
@@ -113,7 +113,7 @@ INSERT INTO `inventory` VALUES (NULL, 'buzz' , 11.50);
 INSERT INTO `inventory` VALUES (NULL, 'woody' , 5.36);
 INSERT INTO `inventory` VALUES (NULL, 'playmobil' , 9.99);
 
-CREATE USER 'userb2b'@'%' IDENTIFIED BY 'Zh0qtDbBRiKsmX4V8dES';
+CREATE USER 'userb2b'@'%' IDENTIFIED BY '****';
  
 GRANT ALL PRIVILEGES ON b2b.* TO 'userb2b'@'%';
 
@@ -125,7 +125,7 @@ INSERT INTO `employee` VALUES (NULL, 'Jepson' , 'Noham', 'aa@gmail.com');
 INSERT INTO `employee` VALUES (NULL, 'Jerome' , 'Liam', 'bb@gmail.com');
 INSERT INTO `employee` VALUES (NULL,  'Jarrett' , 'Den', 'cc@gmail.com');
 
-CREATE USER 'userinternal'@'%' IDENTIFIED BY '9Y8WlgYjPzZznK5SMn2Z';
+CREATE USER 'userinternal'@'%' IDENTIFIED BY '****';
  
 GRANT ALL PRIVILEGES ON internal.* TO 'userinternal'@'%';
 ```
