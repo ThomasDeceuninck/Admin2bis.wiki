@@ -135,3 +135,22 @@ GRANT ALL PRIVILEGES ON internal.* TO 'userinternal'@'%';
 ## ajout d'une table ou d'un utilisateur
 
 ## troubleshooting
+
+### détection d'erreur de configuration
+
+Il existe plusieurs outils qui permettent de faciliter le troubleshooting et la détection d'erreur. Apache en à mis au point plusieurs dont config test sur linux.
+```
+apachectl –configtest
+```
+avec cette commande il détectera les erreurs et potentielles fautes de frappes dans les fichiers de configuration.
+
+### mettre à jour
+
+Un autre moyen simple d'éviter les erreurs est de garder le service à jour via la commande ci dessous à lancer dans le container voulu.
+```
+apt-get update
+```
+### gestion des erreurs
+
+dans le fichier "error_log", se trouvant à la racine d'Apache, sont consignées toutes les erreurs passées lors des lancements, arrêts involontaires, ou autre lorsque le service est up. Un bon réflexe est d'y jeter un coup d'oeil afin d'aider à cerner un éventuel problème avec notre service.
+
