@@ -1,6 +1,6 @@
-# resolver
+# Resolver
 
-## mise en place du container resolver
+## Mise en place du container resolver
 
 Pour commencer, nous avons créé notre container à partir de l'image correspondante et l'avons lancé dans Docker grâce aux lignes suivantes:
 
@@ -42,7 +42,7 @@ EXPOSE 53/udp
 CMD ["/usr/sbin/named","-g"]
 ```
 
-## fichier de configuration
+## Fichier de configuration
 
 Le fichier de configuration personnalisé named.conf à pour objectif de rediriger les requêtes des différents acteurs vers les bons services. Nous avons déclaré plusieurs zones différentes en plus de celles présentes par défaut à savoir:
 - la zone "woodytoys.lab" qu'il redirige vers l'adresse IP correspondante à notre container soa correspondant.
@@ -103,7 +103,7 @@ zone "0.17.172.in-addr.arpa" IN {
 
 # SOA
 
-## lancement du container soa
+## Lancement du container soa
 
 comme pour le resolver nous créons le container basé sur l'image soa et le lançons grâce à ces commandes:
 
@@ -147,7 +147,7 @@ CMD ["/usr/sbin/named","-g"]
 
 ```
 
-## fichiers de configurations
+## Fichiers de configurations
 
 nous avons 3 fichiers de configurations:
 - named.conf qui renvoie les requêtes vers les bons fichiers comme le faisait le resolver sauf que ce sont des fichiers internes.
@@ -269,7 +269,7 @@ $TTL 86400
 
 # Maintenances
 
-## ajout d'un Ressource Record 
+## Ajout d'un Ressource Record 
 
 Dans le cas où un service supplémentaire est créé (autre site dans une autre langue, nouvelle db,...), il faut mettre un Ressource Record dans les 2 fichiers SOA woodytoys.lab et reverse.lab. 
 ```
@@ -307,7 +307,7 @@ zone "la nouvelle zone" IN {
 };
 ```
 
-## erreurs fréquentes et solutions (troubleshooting)
+## Erreurs fréquentes et solutions (troubleshooting)
 
 Une erreur fréquente est qu'un "dig" vers un nom de domaine n'aboutit pas (aucune réponse renvoyée). Dès lors, il faut aller vérifier le fichier de configuration et le fichier de zone avec les outils suivants :
 
