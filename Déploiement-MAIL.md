@@ -19,6 +19,58 @@ COPY main.cf /etc/postfix/
 CMD service postfix start && service dovecot start && tail -f /dev/null
 ```
 
+les fichier dovecot.conf
+
+```
+protocols = pop3 imap
+#Utilisation des utilisateurs syst      mes et des shadow password
+passdb {
+  driver = shadow
+}
+userdb {
+  driver = passwd
+}
+
+#Dovecot doit faire partie du groupe mail pour avoir les permissions sur /var/m>
+mail_privileged_group = mail
+#Indiquer        dovecot o       sendmail stocke les mails et o       il peut c>
+mail_location = mbox:~/mail:INBOX=/var/mail/%u
+#Pas de ssl par facilit       dans le cadre du TP
+ssl=no
+disable_plaintext_auth = no
+#Configuration des logs : On veut un maximum d'information
+log_path=/var/log/dovecot.log
+auth_verbose = yes
+auth_verbose_passwords = yes
+auth_debug = yes
+auth_debug_passwords = yes
+mail_debug = yes
+```
+
+le fichier postfix.conf
+
+```
+# Define server identity
+myhostname = mail.woodytoys.lab
+mydomain = woodytoys.lab
+
+# Outgoing mail must use this as source address domain
+myorigin = $mydomain
+# Accepting local mail delivery for those destinations
+mydestination = $myhostname localhost.$mydomain localhost $mydomain
+
+smtpd_banner = $myhostname ESMTP $mail_name
+
+# Network from which we accept smtp connexions
+mynetworks = 172.17.0.0/24 127.0.0.0/8 [::1]/128
+smtpd_relay_restrictions = permit_mynetworks, reject
+
+#Log configuration
+maillog_file=/var/log/postfix.log
+#debug_peer_list = woodytoys.lab
+#debug_peer_level = 5
+```
+
 ensuite pour lancer notre conteneur on doit lancer les commandes suivantes : 
 
 ```
@@ -74,4 +126,16 @@ PS : il est également important de noter que les utilisateurs sont encodés dir
 
 ## Erreurs fréquentes et solutions (troubleshooting)
 
-Comme solution de troubleshooting, 
+Si vous rencontrez des erreurs pendant votre déploiement de votre conteneur web vous pouvez aller regarder les fichiers logs qui se trouvent : 
+
+- pour dovecot "/var/log/dovecot.log" 
+- pour postfix "/var/log/postfix.log"
+
+vous pouvez également regarder les logs du conteneur mail : 
+
+- docker logs <le nom de votre conteneur>
+
+parfois les ports de votre conteneur mail ne sont pas ouvert, tester l'ouverture des ports avec telnet comme ceci : 
+
+- telnet <adresse ip de votre conteneur> <port que vous voulez joindre>
+- exemple : telnet 10.0.0.1 143
