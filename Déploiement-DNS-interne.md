@@ -266,3 +266,18 @@ $TTL 86400
 6       IN      PTR     db.woodytoys.lab.
 
 ```
+
+# Maintenances
+
+## ajout d'un Ressource Record 
+
+Dans le cas où un service supplémentaire est créé (autre site dans une autre langue, nouvelle db,...), il faut mettre un Ressource Record dans les 2 fichiers SOA woodytoys.lab et reverse.lab. 
+```
+nano /etc/bind/woodytoys.lab
+```
+ensuite rajouter la ligne composée de l'extension (sous-domaine), IN, PTR, et l'adresse IP du nouveau container. 
+```
+extension          IN     A       172.17.0.IP
+```
+
+## erreurs fréquentes et solutions (troubleshooting)
