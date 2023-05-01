@@ -69,3 +69,5 @@ set editor = "nano"
 ```
 
 il est très important que dans ce fichier l'utilisateur que vous préciser soit le même que l'utilisateur existant sur le serveur mail et le mot de passe doit être le même mot de passe qui a été utiliser pour créée l'utilisateur sur le serveur mail.
+
+PS : il est également important de noter que les utilisateurs sont encodés directement dans le conteneur et ne proviennent actuellement pas d'une base de données (utilisateurs physiques vs utilisateurs virtuels). Si un employé arrive dans l'entreprise, il sera obligatoire d'ajouter le nom de l'employé dans le conteneur mail. Afin qu'il puisse utiliser le client "mutt" sur sa machine, il devra créer un utilisateur sur sa machine et modifie le fichier de configuration de "mutt".
