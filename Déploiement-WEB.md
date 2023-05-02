@@ -140,7 +140,7 @@ cd /mysql
 mysql -u root -p 
 source changement.sql
 ```
-avec notre script changement.sql qui par exemple peux rajouter un utilisateur comme ici plus bas
+avec notre script changement.sql qui par exemple peux rajouter un utilisateur comme ici plus bas en prenant soin de commencer par USE b2b
 ```
 USE b2b;
 CREATE TABLE `ajout` (`id` INT AUTO_INCREMENT PRIMARY KEY,`ajout` varchar(255) DEFAULT NULL);
