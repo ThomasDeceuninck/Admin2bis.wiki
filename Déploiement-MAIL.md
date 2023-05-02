@@ -124,6 +124,8 @@ il est très important que dans ce fichier l'utilisateur que vous préciser soit
 
 PS : il est également important de noter que les utilisateurs sont encodés directement dans le conteneur et ne proviennent actuellement pas d'une base de données (utilisateurs physiques vs utilisateurs virtuels). Si un employé arrive dans l'entreprise, il sera obligatoire d'ajouter le nom de l'employé dans le conteneur mail. Afin qu'il puisse utiliser le client "mutt" sur sa machine, il devra créer un utilisateur sur sa machine et modifie le fichier de configuration de "mutt".
 
+Quant à nos e-mails ils sont stockés dans des fichiers du serveur à partir de /var/mail.
+
 ## Erreurs fréquentes et solutions (troubleshooting)
 
 Si vous rencontrez des erreurs pendant votre déploiement de votre conteneur web vous pouvez aller regarder les fichiers logs qui se trouvent : 
