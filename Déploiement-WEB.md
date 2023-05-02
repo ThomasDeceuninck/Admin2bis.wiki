@@ -134,6 +134,20 @@ GRANT ALL PRIVILEGES ON internal.* TO 'userinternal'@'%';
 
 ## ajout d'une table ou d'un utilisateur
 
+Dans le cas où on veux rajouter un utilisateur ou modifier la base de donnée, il faut au préalable créer un script qui appliquera les changements. On ferra ca via les commandes
+```
+cd /mysql
+mysql -u root -p 
+source changement.sql
+```
+avec notre script changement.sql qui par exemple peux rajouter un utilisateur comme ici plus bas
+```
+USE b2b;
+CREATE TABLE `ajout` (`id` INT AUTO_INCREMENT PRIMARY KEY,`ajout` varchar(255) DEFAULT NULL);
+INSERT INTO `employee` VALUES (NULL, 'Ajout1');
+
+```
+
 ## troubleshooting
 
 ### détection d'erreur de configuration
