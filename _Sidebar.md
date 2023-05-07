@@ -11,6 +11,9 @@
 * [[Documentation Hébergement]]
 * [[Déploiement DNS interne]]
 * [[Déploiement WEB]]
+* [[Documentation Hébergement public]]
+* [[Déploiement DNS public]]
+* [[Déploiement WEB public]]
 * [[Déploiement MAIL]]
 
 # Sécurités
