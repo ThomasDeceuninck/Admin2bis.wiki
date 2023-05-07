@@ -3,9 +3,7 @@
 
 Pour l'hébergement de notre partie public nous avons crée une machine virtuelle dans le même groupe de ressource que notre partie interne.
 
-Comment nous avons procédé : 
-Tout d'abord nous avons crée une machine virtuelle sur notre groupe de ressource. Et nous avons mis notre machine virtuelle sur le réseau déjà existant, sur lequel nous avons nos conteneur ACI. Ensuite on a crée un sous réseau pour la machine virtuelle Elle se trouve donc en 172.20.2.0/24 du réseau 172.20.0.0/16. 
-
+Il faudra crée sa machine virtuelle dans le même réseau que la partie interne, mais dans un sous réseau différent.
 ![image](https://user-images.githubusercontent.com/115076071/236689625-72b42da9-9f88-48b9-bb70-1ef7604e8ed4.png)
 
 Lors de la création de la machine virtuelle vous devrez pour effectuez une connexion ssh entre la machine virtuelle et votre machine a vous. Pour ceci vous pouvez généré une nouvelles paires de clé ssh et à la création de la machine virtuelle la clé publique se téléchargera sur votre bureau.
