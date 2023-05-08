@@ -43,4 +43,13 @@ solutions | Cache Poisoning | Man-in-the-middle (ID Spoofing)| Interception/surv
 
 # bibliographie
 
-[ID Spoofing](https://en.wikipedia.org/wiki/Spoofing_attack)
+[1][ID Spoofing wikipedia](https://en.wikipedia.org/wiki/Spoofing_attack)
+
+[2][DNSSec-aware resolver](https://csrc.nist.gov/glossary/term/dnssec_aware_resolver#:~:text=An%20entity%20acting%20in%20the,is%20incapable%20of%20performing%20validation.)
+
+[3][DNS over TLS vs. DNS over HTTPS | Secure DNS](https://www.cloudflare.com/fr-fr/learning/dns/dns-over-tls/)
+
+[4][What is DNS filtering? | Secure DNS servers](https://www.cloudflare.com/fr-fr/learning/access-management/what-is-dns-filtering/)
+
+[5]Chat GPT avec "cite moi les différentes solutions existante pour de la sécurisation DNS"
+
