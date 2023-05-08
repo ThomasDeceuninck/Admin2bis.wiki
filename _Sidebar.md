@@ -17,7 +17,7 @@
 * [[Déploiement MAIL]]
 
 # Sécurités
-* [[Sécurité Hébergement et infra]]
+* [[Sécurité DNS]]
 * [[Sécurité WEB]]
 * [[Sécurité MAIL]]
 
