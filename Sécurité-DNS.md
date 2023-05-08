@@ -1,12 +1,12 @@
 # Menaces à contrecarrer
 
-**ID Spoofing**
+**ID Spoofing** : L'objectif de l'ID Spoofing se base sur l'usurpation d'information d'identification pour pouvoir s'insérer entre le client et le resolver afin d'envoyer des paquets réseaux falsifier au client. Cela pour le rediriger vers de mauvais sites. Pour se prémunir de ce genre d'attaque, il faut un moyen de pouvoir vérifier avec certitude de la provenance du paquet.
 
-**Cache Poisonning**
+**Cache Poisonning** : Dans la même lignée que l'ID Spoofing, le cache poisonning se base aussi sur de l'usurpation d'information sauf que au lieu de s'attaquer à une "route" entre un client et le resolver, c'est une attaque qui consiste à falsifier les informations venant directement du "carrefour" (à savoir le resolver). Le resolver possède un cache dans lequel il stocke les informations récurrente afin d'économiser du temp et réduire son nombre de requêtes aux soa. C'est ce cache qui est attaqué afin d'y changer les informations pour qu'il renvoie tout ces clients sur de mauvaises adresses. Pour s'en prémunir il est nécessaire de pouvoir authentifier que les requêtes viennent bien d'un utilisateur interne de l'entreprise et donc mettre en place un contrôle des requêtes. 
 
-**DDos**
+**DDos** : Le déni de service est une attaque visant le resolver ou un soa en l'inondant de requête afin de le mettre hors service toute la durée de l'attaque le ralentissant dans le meilleur des cas, le forçant à l'arrêt dans le pire. Pour s'en prémunir il est important de pouvoir détecter les requêtes abusives venant d'une machine et de pouvoir les mettre automatiquement en quarantaine ou même de fonctionner avec une black/white liste des machines pour lesquelles les requêtes sont rejetées ou non.
 
-**Tunneling DNS**
+**Tunneling DNS** : Il s'agit d'une attaque, ne s'appliquant pas forcément au DNS mais à tout les autres services disponible, visant à contourner le Firewall au travers du DNS souvent moins controlé que les autres requêtes. Pour contrer cela il faut plus les contrôler afin de pouvoir détecter des paquets suspect et les mettre en quarantaine. 
 
 # Solutions existantes
 
@@ -28,8 +28,16 @@ En résumé, chaque option de sécurité pour le DNS a ses avantages et inconvé
 
 # Comparatif des solutions
 
+solutions|Cache Poisoning| Man-in-the-middle (ID Spoofing)|Interception/surveillance|Déni de service| facilité/remarque implémentation 
+---|---|---|---|---
+a|a|a|a|a
+a|a|a|a|a
+
+
 # solution retenue
 
 # Implémentation
 
 # bibliographie
+
+[ID Spoofing](https://en.wikipedia.org/wiki/Spoofing_attack)
