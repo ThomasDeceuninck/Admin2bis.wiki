@@ -45,9 +45,9 @@ Le serveur de messagerie à été conteneurisée afin de permettre la légèret�
 
 ## Bibliographie 
 
-[1] Virginie Van Den Schrieck, [Synthèse et références pour la théorie](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Date de consultation : 08/05/2023
-[2] Guardia School, [Qu'est ce que le spoofing](https://guardia.school/le-lab/quest-ce-que-le-spoofing.html#:~:text=Le%20spoofing%20par%20usurpation%20d'alias,'adresse%20%C3%A9lectronique%20elle%2Dm%C3%AAme.), Date de consultation : 08/05/2023
-[3] Wikipedia, [Transport Layer Security](https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 08/05/2023
+[1] Virginie Van Den Schrieck, [Synthèse et références pour la théorie](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Date de consultation : 08/05/2023 \
+[2] Guardia School, [Qu'est ce que le spoofing](https://guardia.school/le-lab/quest-ce-que-le-spoofing.html#:~:text=Le%20spoofing%20par%20usurpation%20d'alias,'adresse%20%C3%A9lectronique%20elle%2Dm%C3%AAme.), Date de consultation : 08/05/2023 \
+[3] Wikipedia, [Transport Layer Security](https://fr.wikipedia.org/wiki/Transport_Layer_Security), Date de consultation : 08/05/2023 \
 [4] Syuzanna Papazyan, [Comment améliorer vos défenses contre le phishing et le spoofing ?](https://powerdmarc.com/fr/defend-domain-against-phishing-and-spoofing/), Date de consultation : 08/05/2023
 
 ----
