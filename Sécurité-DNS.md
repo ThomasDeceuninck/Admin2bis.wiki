@@ -28,17 +28,13 @@ En résumé, chaque option de sécurité pour le DNS a ses avantages et inconvé
 
 # Comparatif des solutions
 
-solutions|Cache Poisoning| Man-in-the-middle (ID Spoofing)|Interception/surveillance|Déni de service| facilité/remarque implémentation 
----|---|---|---|---
-**DNSSEC (DNS Security Extensions)**|a|a|a|a
----|---|---|---|---
-**DNSSec-aware resolvers**|a|a|a|a
----|---|---|---|---
-**DNS over TLS (DoT)**|a|a|a|a
----|---|---|---|---
-**DNS over HTTPS (DoH)**|a|a|a|a
----|---|---|---|---
-**DNS filtering**|a|a|a|a
+solutions | Cache Poisoning | Man-in-the-middle (ID Spoofing)| Interception/surveillance | Déni de service | facilité/remarque implémentation 
+---       |     ---         |             ---                |         ---               |    ---          | -------
+**DNSSEC (DNS Security Extensions)** |oui|oui|/|/|Difficile mais court
+**DNSSec-aware resolvers**|oui|oui|/|/|Difficile
+**DNS over TLS (DoT)**|/|/|oui|/|Difficile et problèmes de compatibilités
+**DNS over HTTPS (DoH)**|/|/|oui|/|facile
+**DNS filtering**|moyen|moyen|/|moyen|/
 
 
 # solution retenue
