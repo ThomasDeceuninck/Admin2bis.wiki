@@ -3,18 +3,10 @@
 * Données utilisateurs internes
 * Base de données
 
-# Menaces/failles
+# Vulnérabilités & menaces concernant les biens
 
-* Voir tableau récapitulatif
 
-# Contre-mesures
-
-* Certificats SSL (MITM/sniff de données)
-* Vérifications des caractères dans le code (injections SQL)
-* Restriction d'IP sur la base de données (bruteforce + injections)
-* Limitation de requêtes (DDOS + bruteforce)
-
-# Tableau récapitulatif
+# Menaces/failles et risques
 
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
@@ -28,3 +20,12 @@ Vulnerable and outdated components | Non | Garder à jour les dépendances | 100
 Monitoring | NaN | Aucun système de monitoring a été mis en place | 100%
 Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
 Backup server + DB | OUI| Effectué à la main| 100%
+
+# Contre-mesures par menace
+
+* Certificats SSL (MITM/sniff de données)
+* Vérifications des caractères dans le code (injections SQL)
+* Restriction d'IP sur la base de données (bruteforce + injections)
+* Limitation de requêtes (DDOS + bruteforce)
+
+# Risques résiduels
