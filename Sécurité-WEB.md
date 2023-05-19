@@ -5,6 +5,15 @@
 
 # Vulnérabilités & menaces concernant les biens
 
+## DDOS
+L'attaquant peut inonder les ressources du système afin que celui-ci soit hors-ligne et donc inaccessible par des utilisateurs et/ou administrateurs. Il peut aussi mettre en place un réseau de machines infectées afin d'envoyer une grande quantité de paqutes vers le serveur.
+
+
+## MITM/Sniff
+
+L'attaquant, lorsqu'il a infecté le réseau via une attaque par exemple sur le serveur DNS peut rediriger le trafic vers sa machine afin d'analyser ce qu'il s'y passe et recueillir des informations importantes et même renvoyer/falsifier des informations.
+
+# Bruteforce 
 
 # Menaces/failles et risques
 
