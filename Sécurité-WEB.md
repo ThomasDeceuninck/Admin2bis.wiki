@@ -29,7 +29,7 @@ A l'origine, ces attaques peuvent être de types "zero day" c'est-à-dire qu'une
 
 ## Privilèges et configurations
 
-Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure où un service a été mal configuré ou qu'un utilisateur a reçu des privilèges qu'il n'est pas censé avoir. Il est donc possible pour un attaquant d'abuser des privilèges mal attribués ou d'une configuration mal faite (par exemple, en base de données, un utilisateur avec un privilège "delete").
+Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure où un service a été mal configuré ou qu'un utilisateur a reçu des privilèges qu'il n'est pas censé avoir. Il est donc possible pour un attaquant d'abuser des privilèges mal attribués ou d'une configuration mal faite (par exemple, en base de données, un utilisateur avec un privilège "delete" ou "drop").
 
 # Menaces/failles et risques
 
