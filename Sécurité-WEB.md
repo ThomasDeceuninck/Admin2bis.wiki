@@ -1,6 +1,6 @@
 # Biens à protéger
 
-* Données utilisateurs internes
+* Données des utilisateurs internes
 * Base de données
 
 # Vulnérabilités & menaces concernant les biens
@@ -33,24 +33,37 @@ Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure
 
 # Menaces/failles et risques
 
-Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
---- | ------------- | ---------- | -------------- 
-Injection SQL | OUI | Aucune | 100%
-Injection XSS | OUI | Aucune | 100%
-Session Hijacking | OUI| Aucune | 100%
-Brute force attack | OUI | Aucune | 100%
-Drive-by Attacks | OUI | Aucune  | 100%
-MITM | Oui | Aucune  | 100%
-Vulnerable and outdated components | Non | Garder à jour les dépendances | 100%
-Monitoring | NaN | Aucun système de monitoring a été mis en place | 100%
-Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
-Backup server + DB | OUI| Effectué à la main| 100%
+Type de failles | Vulnérable | Probabilité/Risque
+--- | -------------| -------------- 
+Injection SQL | OUI | 100%
+Injection XSS | OUI | 100%
+MITM/Sniff | OUI| 100%
+Bruteforce  | OUI | 100%
+Composants et services | OUI | 100%
+MITM | Oui | 100%
+Vulnerable and outdated components | Non | 1%
+Privilèges et configurations | OUI |  100%
 
 # Contre-mesures par menace
 
-* Certificats SSL (MITM/sniff de données)
-* Vérifications des caractères dans le code (injections SQL)
+
+## DDOS
+
 * Restriction d'IP sur la base de données (bruteforce + injections)
 * Limitation de requêtes (DDOS + bruteforce)
+
+## MITM/Sniff
+* Certificats SSL (MITM/sniff de données)
+
+## Bruteforce 
+
+
+## Injections
+
+Beaucoup d'injections sont évitables dans la mesure où une vérification des caractères peut être mise en place de façon relativement simple. (ex: interdire/détecter les caractères '\' ou '/')
+
+## Composants et services
+
+## Privilèges et configurations
 
 # Risques résiduels
