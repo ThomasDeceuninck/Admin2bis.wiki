@@ -24,7 +24,8 @@ Dans la trusted zone nous mettrons les services qui ne sont utiles que depuis l'
 
 # Infrastructure et hébergement
 
-<img width="798" alt="image" src="https://user-images.githubusercontent.com/115076071/225620656-79b04c84-8151-4617-89e1-e0e61375c039.png">
+![Schema_hebergeur_final drawio](https://github.com/ThomasDeceuninck/Admin2bis/assets/73338107/6ae0b932-fc06-4321-b62d-4547c378d792)
+
 
 ## Explication
 
