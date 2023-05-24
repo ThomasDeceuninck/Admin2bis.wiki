@@ -18,7 +18,7 @@ Nous possédons dans le projet 2 biens concernant le DNS à protéger.
 
 **Tunneling DNS** : Il s'agit d'une attaque, ne s'appliquant pas forcément au DNS mais à tout les autres services disponible, visant à contourner le Firewall au travers du DNS souvent moins contrôlé que les autres requêtes. Pour contrer cela il faut plus les contrôler afin de pouvoir détecter des paquets suspect et les mettre en quarantaine. 
 
-## tableau comparatif des risques par attaque
+## tableau comparatif des risques par attaque [8]
 
 attaque|probabilité d'occurence|impact sur le service|estimation du risque|contre mesures
 ---|----|----|----|----
