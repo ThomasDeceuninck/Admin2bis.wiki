@@ -25,7 +25,7 @@ attaque|probabilité d'occurence|impact sur le service|estimation du risque|cont
 ID spoofing|faible|variable|faible|DNSSec-aware resolvers, DNSSec
 cache poisonning|moyen|élevé|moyen|DNSSec-aware resolvers, DNSSec
 DDos|moyen-élevé|élevé|élevé|DNS filtering
-Tunneling DNS|faible-moyen|élevé|moyen-élevé|
+Tunneling DNS|faible-moyen|élevé|moyen-élevé|DoT, DoH
 
 Il faut de noter que la probabilité, l'impact et l'estimation du risque peuvent varier en fonction de la configuration du serveur DNS, des mesures de sécurité mises en place et de l'environnement spécifique.
 
