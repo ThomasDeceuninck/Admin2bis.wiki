@@ -62,6 +62,14 @@ solutions | Cache Poisoning | Man-in-the-middle (ID Spoofing)| Interception/surv
 
 Nous allons partir sur une solution de DNSSec classique car c'est la solution la plus complète proposée car le DNS over TLS et HTTPS sont un peu hors de notre champ d'action. La documentation est également conséquente et ajouter le DNSSec s'applique bien à notre configuration en place. 
 
+Il existe cependant quelques risques résiduels avec le service une fois implémenté.
+
+- Adoption limitée : L'adoption de DNSSec par les opérateurs de noms de domaine et les fournisseurs de services DNS est encore limitée, ce qui peut entraîner une couverture incomplète et des vulnérabilités persistantes.
+
+- Risques de clés compromises : Comme avec tout système basé sur des clés de chiffrement, il existe un risque de compromission des clés utilisées dans DNSSec. Si une clé est compromise, cela pourrait permettre à un attaquant de générer de fausses signatures et de compromettre l'intégrité des données DNS.
+
+- Surcharge de trafic : L'utilisation de DNSSec implique l'ajout de données supplémentaires dans les réponses DNS, ce qui peut entraîner une augmentation de la taille des paquets DNS et potentiellement une surcharge de trafic sur les réseaux. Ce problèmes reste cependant fort minime au vue de l'appliation qu'on en fait.
+
 # Implémentation [6]
 
 dans le Dockerfile il faut commencer par télécharger les bind9-utils en plus
