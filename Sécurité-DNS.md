@@ -16,7 +16,18 @@ Nous possédons dans le projet 2 biens concernant le DNS à protéger.
 
 **DDos** : Le déni de service est une attaque visant le resolver ou un soa en l'inondant de requête afin de le mettre hors service toute la durée de l'attaque le ralentissant dans le meilleur des cas, le forçant à l'arrêt dans le pire. Pour s'en prémunir il est important de pouvoir détecter les requêtes abusives venant d'une machine et de pouvoir les mettre automatiquement en quarantaine ou même de fonctionner avec une black/white liste des machines pour lesquelles les requêtes sont rejetées ou non.
 
-**Tunneling DNS** : Il s'agit d'une attaque, ne s'appliquant pas forcément au DNS mais à tout les autres services disponible, visant à contourner le Firewall au travers du DNS souvent moins controlé que les autres requêtes. Pour contrer cela il faut plus les contrôler afin de pouvoir détecter des paquets suspect et les mettre en quarantaine. 
+**Tunneling DNS** : Il s'agit d'une attaque, ne s'appliquant pas forcément au DNS mais à tout les autres services disponible, visant à contourner le Firewall au travers du DNS souvent moins contrôlé que les autres requêtes. Pour contrer cela il faut plus les contrôler afin de pouvoir détecter des paquets suspect et les mettre en quarantaine. 
+
+## tableau comparatif des risques par attaque
+
+attaque|probabilité d'occurence|impact sur le service|estimation du risque|contre mesures
+---|----|----|----|----
+ID spoofing|faible|variable|faible|DNSSec-aware resolvers, DNSSec
+cache poisonning|moyen|élevé|moyen|DNSSec-aware resolvers, DNSSec
+DDos|moyen-élevé|élevé|élevé|DNS filtering
+Tunneling DNS|faible-moyen|élevé|moyen-élevé|
+
+Il faut de noter que la probabilité, l'impact et l'estimation du risque peuvent varier en fonction de la configuration du serveur DNS, des mesures de sécurité mises en place et de l'environnement spécifique.
 
 # Solutions existantes [5]
 
@@ -119,4 +130,6 @@ pour finir il faut enregistrer dans le registrar (auprès du professeur) afin qu
 [6] [tuto DNSSec](https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/) consulté le 9/5/23
 
 [7] [moodle du cours](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76304) consulté le 9/5/23
+
+[8] Chat GPT avec "cite moi les différentes attaques possibles contre un serveur DNS en spécifiant: leur probabilité d occurence, si l impact des dégats sur le serveur est élevé ou non, l'estimation du risque, et les contre mesures possibles" consulté le 24/5/23
 
