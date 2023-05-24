@@ -1,12 +1,14 @@
 # Biens à protéger
 
+## possessions physiques à protéger
+
 Nous possédons dans le projet 2 biens concernant le DNS à protéger.
 
 - En premier, nous avons un SOA externe qui est exposé à internet afin de permettre aux resolvers externes au projet de le consulter pour avoir accès à nos différents serveurs publics (mail, site b2b, site interne). Dans sa situation il faut tenter de le sécuriser au maximum contre tout types d'attaques venant directement d'internet.
 
 - nous avons également un container resolver + SOA interne à l'entreprise donc accessible uniquement par les utilisateurs de la lan. Dans ce cas ci il faut sécuriser le resolver contre différentes menaces pouvant venir de l'intérieur de l'entreprise car seul eux peuvent lui faire des requêtes.
 
-# Menaces à contrecarrer [7]
+## Ce contre quoi il faut se protéger [7]
 
 **ID Spoofing** : L'objectif de l'ID Spoofing se base sur l'usurpation d'information d'identification pour pouvoir s'insérer entre le client et le resolver afin d'envoyer des paquets réseaux falsifier au client. Cela pour le rediriger vers de mauvais sites. Pour se prémunir de ce genre d'attaque, il faut un moyen de pouvoir vérifier avec certitude de la provenance du paquet. [1]
 
