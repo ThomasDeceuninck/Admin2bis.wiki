@@ -8,7 +8,9 @@
 Pour cela nous aurons à créer 4 containers:
 - 2 containers pouvant faire tourner 1 sites php
 - 1 container pouvant faire tourner et exposer un site en html
-- 1 container ccontenant la base de donnée relatives aux 2 sites php
+- 1 container contenant la base de donnée relatives aux 2 sites php
+
+En résumé, l'architecture proposée consiste à héberger le site vitrine en HTML dans un conteneur, le site de vente réservée aux revendeurs en PHP dans un autre et la base de données MySQL pour le site de vente réservée aux revendeurs en PHP dans un troisième conteneur. Un reverse proxy ou un serveur frontal peut être utilisé pour gérer le routage des requêtes HTTP vers les sites appropriés.  Le reverse proxy peut être configuré pour rediriger les requêtes en fonction de l'URL ou du nom d'hôte vers les conteneurs appropriés. Cette architecture offre une isolation des applications rendant le servie plus flexible en cas (par exemple) de migration ou de mise en quarantaine d'une partie sans impacter l'autre site. Elle permet également de meilleures performances dû à leur isolation de 1 site/container car d'expérience, mettre plusieurs sites sur 1 container peut vite atteindre le seuil de performanc de ce dernier.
 
 # Site web
 
