@@ -67,8 +67,19 @@ Sur ce point nous pourront parler de consommation pour tenter de choisir la moin
 
 ## Choix et justifications
 
-Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix : il est régulièrement mis à jour ; il est open source, ce qui nous évite de payer une licence et colle avec nos valeurs de développement durable; il est compatible avec UNIX (donc linux) donc fonctionnera sur notre VPS ; son support et sa documentation sont conséquents, nous facilitant la vie en cas de problèmes et il supporte le PHP. 
-## Critères de refus
+Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix :
+
+- Mise à jour régulière : Apache est régulièrement mis à jour, ce qui garantit que nous bénéficierons des dernières fonctionnalités et des correctifs de sécurité importants.
+
+- Open source et valeurs de développement durable : Apache étant open source, nous n'avons pas besoin de payer une licence, ce qui correspond à nos valeurs de développement durable. De plus, en étant open source, nous avons la possibilité de personnaliser et d'adapter le service selon nos besoins spécifiques.
+
+- Compatibilité avec UNIX (Linux) : Apache est compatible avec les systèmes d'exploitation basés sur UNIX, ce qui signifie qu'il fonctionnera parfaitement sur notre VPS (Virtual Private Server) qui utilise Linux.
+
+- Support et documentation : Apache bénéficie d'un support actif de la communauté et d'une documentation abondante. Cela facilitera la résolution des problèmes éventuels et nous permettra de tirer pleinement parti des fonctionnalités offertes par Apache.
+
+- Support du PHP : Apache est compatible avec le langage de programmation PHP, ce qui est essentiel pour notre site web qui utilise PHP comme technologie de développement.
+
+De plus, il est important de souligner que la sécurité est un critère essentiel pour notre choix de service web. Apache offre des fonctionnalités de sécurité avancées, telles que la prise en charge d'HTTPS pour assurer la confidentialité des données et les patchs de sécurité réguliers pour protéger notre site web contre les vulnérabilités connues.
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
