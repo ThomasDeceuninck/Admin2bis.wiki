@@ -34,10 +34,10 @@ Pour cela nous aurons à créer 4 containers:
 
 service | prix/accessibilité | documentation | personnalisable | Développement durable | autre
 -|-|-|-|-|-
-IIS|essai gratuit puis sur demande|faible|faible|pas d'engagement sur l'avenir et service dérivé non opensource|/
-Apache|gratuit et opensource|élevée|élevé|/|expérience acquise sur ce service
-Nginx|gratuit et opensource|élevée|moyen|/|permet le multithread par rapport à son concurrent direct
-Google web service|payant inclut dans un forfait cloud|faible|faible|engagements promis sur l'avenir mais service dérivé de Apache et non opensource|il est disponible dans un pack de services d'hébergement proposé par google
+IIS|essai gratuit puis sur demande[1]|faible[2]|faible|pas d'engagement sur l'avenir et service dérivé non opensource|/
+Apache|gratuit et opensource[3]|élevée[4]|élevé|/|expérience acquise sur ce service[5]
+Nginx|gratuit et opensource[3]|élevée[6]|moyen|/|permet le multithread par rapport à son concurrent direct[4]
+Google web service|payant inclut dans un forfait cloud[7]|faible[7]|faible|engagements promis sur l'avenir mais service dérivé de Apache et non opensource|il est disponible dans un pack de services d'hébergement proposé par google[7]
 
 
 
