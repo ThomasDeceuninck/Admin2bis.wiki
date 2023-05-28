@@ -106,21 +106,21 @@ nous sommes forcé d'utilisé mysql. Utilisant docker, nous n'avons pas énormé
 
 # bibliographie
 
-### consulté le 24/02/2023
+[1] Wikipedia. "Apache HTTP Server." Consulté le 24/02/2023. [En ligne] Disponible sur : https://fr.wikipedia.org/wiki/Apache_HTTP_Server.
 
-[1] 9 février 2023 - [page wikipedia apache](https://fr.wikipedia.org/wiki/Apache_HTTP_Server)
+[2] Docker Hub. "MySQL." Consulté le 24/02/2023. [En ligne] Disponible sur : https://hub.docker.com/_/mysql.
 
-[2] 2023 - site officiel de docker [page de création de container mysql](https://hub.docker.com/_/mysql)
+[3] Google. "Google Sustainability." Consulté le 24/02/2023. [En ligne] Disponible sur : https://sustainability.google/intl/fr/commitments/.
 
-[3] équipe officielle google [google sustainability](https://sustainability.google/intl/fr/commitments/)
+[4] Green IT. "G-WAN consomme 15x moins de ressources qu'Apache." Consulté le 24/02/2023. [En ligne] Disponible sur : https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/.
 
-[4] 9 septembre 2009 - Frederic Bordage [green it apache](https://www.greenit.fr/2009/09/09/g-wan-consomme-15x-moins-de-ressources-qu-apache/)
+[5] Microsoft. "Microsoft Sustainability." Consulté le 24/02/2023. [En ligne] Disponible sur : https://www.microsoft.com/fr-fr/sustainability.
 
-[5] équipe officielle microsoft [microsoft durability](https://www.microsoft.com/fr-fr/sustainability)
+[6] Busutill, Quentin. "Tuto Optimisation Nginx." Consulté le 24/02/2023. [En ligne] Disponible sur : https://buzut.developpez.com/tutoriels/optimisation-nginx/.
 
-[6] 3 décembre 2017 - Quentin Busutill [tuto nginx](https://buzut.developpez.com/tutoriels/optimisation-nginx/)
+[7] Wikipedia. "NGINX." Consulté le 24/02/2023. [En ligne] Disponible sur : https://fr.wikipedia.org/wiki/NGINX.
 
-[7] 30 juin 2021 - [wikipedia nginx](https://fr.wikipedia.org/wiki/NGINX)
+[8] RDR-IT. "Windows 10 : installer un serveur web IIS." Consulté le 24/02/2023. [En ligne] Disponible sur : https://rdr-it.com/windows-10-installer-un-serveur-web-iis/.
 
-[8] équipe de RDR-IT [Windows 10 : installer un serveur web IIS](https://rdr-it.com/windows-10-installer-un-serveur-web-iis/)
+
 
