@@ -63,9 +63,10 @@ Cela ne nécessite pas forcément que cela revienne le moins cher possible, mais
 Sur ce point nous pourront parler de consommation pour tenter de choisir la moins élevée. Le numérique est à ce jour la ressource la plus polluante dans le monde avec ces 1500 TWh/an. Parmi des solutions que nous n'avons pas citée se trouve GWAN qui consommerait 15x moins que Apache selon le site greenIT, mais en poussant un peu plus les recherche il est tout simplement introuvable [4]. Sur cet aspect google s'est fortement engagé sur son développement durable avec des objectifs ambitieux pour 2030 [ici](https://sustainability.google/intl/fr/commitments/) [3]. Microsoft ne s'est pas engagé comme son homologue, mais à un rapport annuel disponible [ici](https://www.microsoft.com/fr-fr/sustainability) [5]. 
 
 
+## Solutions à implémenter
 
+### Choix et justifications
 
-## Choix et justifications
 
 Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont motivé ce choix :
 
@@ -80,6 +81,8 @@ Nous avons choisi de partir sur le service web Apache. Plusieurs éléments ont 
 - Support du PHP : Apache est compatible avec le langage de programmation PHP, ce qui est essentiel pour notre site web qui utilise PHP comme technologie de développement.
 
 De plus, il est important de souligner que la sécurité est un critère essentiel pour notre choix de service web. Apache offre des fonctionnalités de sécurité avancées, telles que la prise en charge d'HTTPS pour assurer la confidentialité des données et les patchs de sécurité réguliers pour protéger notre site web contre les vulnérabilités connues.
+
+### critères de refus
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
