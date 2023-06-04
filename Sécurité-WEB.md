@@ -37,26 +37,16 @@ Type de failles | Vulnérable | Probabilité/Risque
 --- | -------------| -------------- 
 Injection SQL | OUI | 100%
 Injection XSS | OUI | 100%
-MITM/Sniff | OUI| 100%
 Bruteforce  | OUI | 100%
-Composants et services | OUI | 100%
-MITM | Oui | 100%
-Vulnerable and outdated components | Non | 1%
-Privilèges et configurations | OUI |  100%
+Composants et services | Non | 10%
+MITM/Sniff | Non | 10%
+Vulnerable and outdated components | Non | 10%
+Privilèges et configurations | Non | 10%
 
-# Contre-mesures par menace
-
-
-## DDOS
-
-* Restriction d'IP sur la base de données (bruteforce + injections)
-* Limitation de requêtes (DDOS + bruteforce)
+# Contre-mesures par menace & mise en place
 
 ## MITM/Sniff
-* Certificats SSL (MITM/sniff de données)
-
-## Bruteforce 
-
+Des certificats SSL (MITM/sniff de données) ont été mis en place sur les 2 sites externes.
 
 ## Injections
 
@@ -64,6 +54,12 @@ Beaucoup d'injections sont évitables dans la mesure où une vérification des c
 
 ## Composants et services
 
+Les composants et services ont été mis à jour.
+
 ## Privilèges et configurations
 
+Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données
+
 # Risques résiduels
+
+Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce et aux injections (XSS et SQL). 
