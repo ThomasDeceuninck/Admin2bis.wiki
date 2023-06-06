@@ -140,7 +140,43 @@ Une fois que le service fonctionne, il est important de pouvoir le maintenir fon
 
 ### Maintenance
 
-Le seul point de maintenance nécessaire serait dans le cas où on désirerait changer/supprimer/ajouter un ressource record. Dans ce cas il est nécessaire 
+Le seul point de maintenance nécessaire serait dans le cas où on désirerait changer/supprimer/ajouter un ressource record. 
+
+Dans le cas où un service supplémentaire est créé (autre site dans une autre langue, nouvelle db,...), il faut mettre un Ressource Record dans les 2 fichiers SOA woodytoys.lab et reverse.lab. 
+```
+nano /etc/bind/woodytoys.lab
+```
+ensuite rajouter la ligne composée de l'extension (sous-domaine), IN, A, et l'adresse IP du nouveau container. 
+```
+extension          IN     A       172.17.0.IP
+```
+faire pareil avec le fichier reverse.lab
+```
+nano /etc/bind/reverse.lab
+```
+ensuite rajouter la ligne composée de l'adresse IP, IN, PTR, et l'extension suivi du domaine. 
+```
+IP       IN      PTR     extension.woodytoys.lab.
+```
+
+si on a besoin d'ajouter une nouvelle zone, il va falloir ajouter cela dans le fichier "named.conf" du SOA et du DNS : 
+
+```
+SOA :
+zone "la nouvelle zone" IN {
+    type master;
+    file "le chemin de votre fichier";
+    allow-update { none;};
+    notify no;
+};
+
+RESOLVER :
+zone "la nouvelle zone" IN {
+    type forward;
+    forwarders{l'adresse ip de votre conteneur SOA};
+    forward only;
+};
+``` 
 
 
 # bibliographie
