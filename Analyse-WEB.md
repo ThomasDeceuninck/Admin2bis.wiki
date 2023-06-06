@@ -89,7 +89,7 @@ De plus, il est important de souligner que la sécurité est un critère essenti
 
 Nous listons également ci-dessous quelques raisons de pourquoi les autres solutions envisagées ont été écarté:
 
-* IIS : ce service est propriétaire et ne tourne pas sur Linux et ne correspond pas aux principes de développements durable que nous défendons.
+* IIS : il ne supporte pas PHP, de plus ce service est propriétaire et ne tourne pas sur Linux et ne correspond pas aux principes de développements durable que nous défendons.
 * Nginx : il n'est pas possible d'intégrer de module PHP directement et nécessite d'utiliser l'aspect reverse proxy du service pour cela, ce qui complique la configuration en général. 
 * Google web service : ce service est propriétaire et ne correspond pas aux principes de développements durable que nous défendons.
 
