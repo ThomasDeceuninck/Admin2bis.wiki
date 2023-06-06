@@ -181,7 +181,7 @@ zone "la nouvelle zone" IN {
 Ces étapes étaient déjà présentes dans la documentation DNS sauf que il est désormais nécessaire de resigner la zone via la commande:
 
 ```
-
+dnssec-signzone -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -o l2-6.ephec-ti.be
 ```
 
 
