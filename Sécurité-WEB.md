@@ -33,15 +33,14 @@ Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure
 
 # Menaces/failles et risques
 
-Type de failles | Vulnérable | Probabilité/Risque
---- | -------------| -------------- 
-[2] Injection SQL | OUI | 100%
-[1] Injection XSS | OUI | 100%
-Bruteforce  | OUI | 100%
-Composants et services | Non | 10%
-[3] MITM/Sniff | Non | 10%
-Vulnerable and outdated components | Non | 10%
-Privilèges et configurations | Non | 10%
+Type de failles | Vulnérable | Probabilité | Impact | Implémentation de contre-mesures
+--- | -------------| -------------- | -------------- | -------------- 
+[2] Injection SQL | OUI | 100% | élevé | Non
+[1] Injection XSS | OUI | 100% | élevé | Non
+Bruteforce  | OUI | 100% | modéré | Non
+Composants et services | Non | 10% | élevé | Oui
+[3] MITM/Sniff | Non | 10% | élevé | élevé | Oui
+Privilèges et configurations | Non | 10% | très élévé | Oui
 
 # Contre-mesures par menace & mise en place
 
@@ -58,7 +57,7 @@ Les composants et services ont été mis à jour.
 
 ## Privilèges et configurations
 
-Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données
+Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données (Principe du moindre privilège).
 
 # Risques résiduels
 
