@@ -53,7 +53,7 @@ Beaucoup d'injections sont évitables dans la mesure où une vérification des c
 
 ## Composants et services
 
-Les composants et services ont été mis à jour.
+Les composants et services ont été mis à jour. Concernant le hardening des serveurs, les conteneurs docker ne contiennent que les services et composants nécessaires au bon fonctionnement des sites (apache2 et extensions PHP).
 
 ## Privilèges et configurations
 
@@ -61,7 +61,20 @@ Une restriction de privilège a été appliqué dans la gestion des utilisateurs
 
 # Risques résiduels
 
-Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce dans les champs de formulaires et aux injections (XSS et SQL). 
+Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce dans les champs de formulaires et aux injections (XSS et SQL) étant donné qu'aucune contre-mesure n'a été mise en place
+
+Type de failles | Implémentation de contre-mesures
+--- | -------------- 
+[2] Injection SQL | Non
+[1] Injection XSS | Non
+Bruteforce  | Non
+Composants et services | Oui
+[3] MITM/Sniff  | Oui
+Privilèges et configurations | Oui
+
+# Monitoring et surveillance
+
+Un backup de la base de données sur un site différent est à prévoir. De même, des vérifications fréquentes de mise à jour ainsi qu'une vérification et une analyse des logs (parefeu, base de données et requêtes liées aux différents sites webs) sont nécessaires.
 
 # Bibliographie 
 
