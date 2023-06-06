@@ -48,6 +48,7 @@ Privilèges et configurations | Non | 10% | très élévé | Oui
 Des certificats SSL (MITM/sniff de données) ont été mis en place sur les 2 sites externes.
 
 ![HTTPS_ADM](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/744f7f98-dfa8-47a8-9fc3-96d06ac7847a)
+<br>
 ![HTTPS_ADM_2png](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/47fd19a4-ce22-4faa-bd62-04e0ba61b6c4)
 
 ## Injections
@@ -58,9 +59,11 @@ Beaucoup d'injections sont évitables dans la mesure où une vérification des c
 
 Les composants et services ont été mis à jour. Concernant le hardening des serveurs, les conteneurs docker ne contiennent que les services et composants nécessaires au bon fonctionnement des sites (apache2 et extensions PHP).
 
+![PROC_ADM](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/1a54fd50-8f6a-4a8d-8d4a-53df8c7b870d)
+
 ## Privilèges et configurations
 
-Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données (Principe du moindre privilège).
+Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données (Principe du moindre privilège). Seule les machines serveurs sont autorisées à faire des requêtes via leur adresse IP interne.
 ```
 CREATE USER 'userb2b_select'@'%' IDENTIFIED BY 'Zh0qtDbBRiKsmX4V8dES';
 CREATE USER 'userb2b_insert'@'%' IDENTIFIED BY 'Ah0qtDsoCK89S6dzv9sd';
@@ -84,7 +87,7 @@ Privilèges et configurations | Oui
 
 # Monitoring et surveillance
 
-Un backup de la base de données sur un site différent est à prévoir. De même, des vérifications fréquentes de mise à jour ainsi qu'une vérification et une analyse des logs (parefeu, base de données et requêtes liées aux différents sites webs) sont nécessaires.
+Un backup de la base de données sur un site différent est à prévoir. De même, des vérifications fréquentes de mise à jour ainsi qu'une vérification et une analyse des logs (parefeu, base de données et requêtes liées aux différents sites webs) sont nécessaires. 
 
 # Bibliographie 
 
