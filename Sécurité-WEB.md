@@ -87,7 +87,7 @@ Privilèges et configurations | Oui
 
 # Monitoring et surveillance
 
-Un backup de la base de données sur un site différent est à prévoir. De même, des vérifications fréquentes de mise à jour ainsi qu'une vérification et une analyse des logs (parefeu, base de données et requêtes liées aux différents sites webs) sont nécessaires. Des outils comme LibreNMS et Wireshark peuvent être utilisés pour surveiller le trafic réseau afin de détecter d'éventuelles attaques.
+Un backup de la base de données sur un site différent est à prévoir. De même, des vérifications fréquentes de mise à jour ainsi qu'une vérification et une analyse des logs (parefeu, base de données et requêtes liées aux différents sites webs) sont nécessaires. Des outils comme LibreNMS et Wireshark peuvent être utilisés pour surveiller le trafic réseau et l'état des services afin de détecter d'éventuelles attaques.
 
 # Bibliographie 
 
