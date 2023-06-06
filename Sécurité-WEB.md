@@ -62,7 +62,7 @@ Une restriction de privilège a été appliqué dans la gestion des utilisateurs
 
 # Risques résiduels
 
-Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce et aux injections (XSS et SQL). 
+Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce dans les champs de formulaires et aux injections (XSS et SQL). 
 
 # Bibliographie 
 
