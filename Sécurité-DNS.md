@@ -178,6 +178,12 @@ zone "la nouvelle zone" IN {
 };
 ``` 
 
+Ces étapes étaient déjà présentes dans la documentation DNS sauf que il est désormais nécessaire de resigner la zone via la commande:
+
+```
+
+```
+
 
 # bibliographie
 
