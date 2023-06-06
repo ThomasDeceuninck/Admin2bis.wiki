@@ -70,6 +70,10 @@ Il existe cependant quelques risques résiduels avec le service une fois implém
 
 - Surcharge de trafic : L'utilisation de DNSSec implique l'ajout de données supplémentaires dans les réponses DNS, ce qui peut entraîner une augmentation de la taille des paquets DNS et potentiellement une surcharge de trafic sur les réseaux. Ce problèmes reste cependant fort minime au vue de l'appliation qu'on en fait.
 
+- Pas de couverture totale (DDOS) : Au vue de la seule implémentation du DNSSec, certaines attaques ne sont pas couvertes comme vérifiable sur le tableau ci-dessus. C'est notamment le cas des attaques DDOS contre lesquelles la sécurité DNSSec ne protège pas. Cela touche au principe d'accessibilité nécessaire au bon fonctionnement de notre service. En revanche, ce n'est pas une attaque dangereuse pour l'intégrité de notre service. C'est également une attaque qui peut être également contrée par le Firewall (à prendre en compte dans l'analyse de sécurité d'hébergement).
+
+- Pas de couverture totale (Interception/surveillance) : Sur ce point là il y a un risque qu'un tiers malveillant puisse intercepter les messages provenant de notre DNS en réponse à une requête extérieur car seules les requêtes entrantes utilisent une combinaison de clés pour être décryptées. Néanmoins cette attaque ne touche pas à l'intégrité et au bon fonctionnement de notre service.
+
 # Implémentation [6]
 
 dans le Dockerfile il faut commencer par télécharger les bind9-utils en plus
