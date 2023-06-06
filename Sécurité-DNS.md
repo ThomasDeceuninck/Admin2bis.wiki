@@ -72,7 +72,7 @@ Il existe cependant quelques risques résiduels avec le service une fois implém
 
 - Pas de couverture totale (DDOS) : Au vue de la seule implémentation du DNSSec, certaines attaques ne sont pas couvertes comme vérifiable sur le tableau ci-dessus. C'est notamment le cas des attaques DDOS contre lesquelles la sécurité DNSSec ne protège pas. Cela touche au principe d'accessibilité nécessaire au bon fonctionnement de notre service. En revanche, ce n'est pas une attaque dangereuse pour l'intégrité de notre service. C'est également une attaque qui peut être également contrée par le Firewall (à prendre en compte dans l'analyse de sécurité d'hébergement).
 
-- Pas de couverture totale (Interception/surveillance) : Sur ce point là il y a un risque qu'un tiers malveillant puisse intercepter les messages provenant de notre DNS en réponse à une requête extérieur car seules les requêtes entrantes utilisent une combinaison de clés pour être décryptées. Néanmoins cette attaque ne touche pas à l'intégrité et au bon fonctionnement de notre service.
+- Pas de couverture totale (Interception/surveillance) : Sur ce point là il y a un risque qu'un tiers malveillant puisse intercepter les messages provenant de notre DNS en réponse à une requête extérieur car seules les requêtes entrantes utilisent une combinaison de clés pour être décryptées. Néanmoins cette attaque ne touche pas à l'accessibilité, l'intégrité ni au bon fonctionnement de notre service. Le risque se trouve au niveau de la protection à la vie privée.
 
 # Implémentation [6]
 
