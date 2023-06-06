@@ -20,8 +20,8 @@ L'attaquant utilise un dictionnaire de mots de passe courants ou noms d'utilisat
 ## Injections
 
 Il existe plusieurs types d'injections liées à une attaque sur un site Web. Seules les plus importantes vont être abordées : XSS et SQL.
-Les injections XSS se réalisent du côté client avec du code "frontend" et permettent l'injection de code malveillant dans d'autres sessions utilisateurs. Il est dès lors possible d'afficher de fausses pages ou de rediriger les entrées utilisateurs.
-Les injectons SQL se réalisent du côté client également mais celles-ci cherchent avant tout à impacter le serveur et pas directement les utilisateurs. L'attaquant va créer un script "SQL" et essayer de faire passer celui-ci dans un formulaire javascript par exemple. Le but de l'attaquant est souvent de récupérer des données utilisateurs ou de mettre une page d'administration cachée sur le serveur.
+Les injections XSS [1] se réalisent du côté client avec du code "frontend" et permettent l'injection de code malveillant dans d'autres sessions utilisateurs. Il est dès lors possible d'afficher de fausses pages ou de rediriger les entrées utilisateurs.
+Les injectons SQL [2]se réalisent du côté client également mais celles-ci cherchent avant tout à impacter le serveur et pas directement les utilisateurs. L'attaquant va créer un script "SQL" et essayer de faire passer celui-ci dans un formulaire javascript par exemple. Le but de l'attaquant est souvent de récupérer des données utilisateurs ou de mettre une page d'administration cachée sur le serveur.
 
 ## Composants et services
 
@@ -35,11 +35,11 @@ Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure
 
 Type de failles | Vulnérable | Probabilité/Risque
 --- | -------------| -------------- 
-Injection SQL | OUI | 100%
-Injection XSS | OUI | 100%
+[2] Injection SQL | OUI | 100%
+[1] Injection XSS | OUI | 100%
 Bruteforce  | OUI | 100%
 Composants et services | Non | 10%
-MITM/Sniff | Non | 10%
+[3] MITM/Sniff | Non | 10%
 Vulnerable and outdated components | Non | 10%
 Privilèges et configurations | Non | 10%
 
@@ -63,3 +63,9 @@ Une restriction de privilège a été appliqué dans la gestion des utilisateurs
 # Risques résiduels
 
 Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce et aux injections (XSS et SQL). 
+
+# Bibliographie 
+
+* [1] Riadh HAJJI, [apcpedagogie](https://apcpedagogie.com/les-injections-html-xss/), version du 28 octobre 2019
+* [2] Shaumik Daityari, [kinsta](https://kinsta.com/fr/blog/injections-sql/), version du 18 juillet 2022
+* [3] SamX, [wikipédia](https://en.wikipedia.org/wiki/Man-in-the-middle_attack), version du 25 mai 2023
