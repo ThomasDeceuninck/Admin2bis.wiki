@@ -124,6 +124,17 @@ zone "l2-6.ephec-ti.be" {
 pour finir il faut enregistrer dans le registrar (auprès du professeur) afin qu'il reconnaisse le DNSSec.
 
 
+# Monitoring et maintenance
+
+Une fois que le service fonctionne, il est important de pouvoir le maintenir fonctionnel. Voici une liste de bons réflexes à faire régulièrement pour vérifier que le service ne possède pas de problèmes.
+
+- Vérifiez les performances : Utilisez des outils de benchmarking comme DNSPerf ou DNSBench pour mesurer les performances de votre service DNSSEC. Vous pouvez effectuer des tests de charge pour évaluer les temps de réponse et identifier les éventuels goulots d'étranglement. cela peut permettre d'optimiser la configuration de votre serveur DNSSEC en fonction des résultats des tests.
+
+- Effectuez des mises à jour régulières : Assurez-vous de suivre les mises à jour du logiciel DNSSEC que vous utilisez en l'occurence BIND9. Consultez les documentations et les sites web des fournisseurs pour obtenir les dernières versions et correctifs de sécurité. Utilisez des outils de gestion de packages tels que yum, apt ou pkg pour mettre à jour les logiciels de manière régulière.
+
+- Effectuez des tests de validation : Utilisez des outils tels que dnssec-check, DNSViz ou Verisignlabs DNSSEC Debugger pour effectuer des tests de validation DNSSEC. Ces outils permettent de vérifier si les signatures DNS sont correctement générées et vérifiées. Ils peuvent également vous aider à identifier les problèmes de configuration et les erreurs potentielles.
+
+- Gardez les clés à jour : Utilisez des outils de gestion de clés DNSSEC tels que OpenDNSSEC ou Knot DNS pour gérer les clés de signature (KSK) et les clés de zone (ZSK). Ces outils facilitent la rotation et la mise à jour régulière des clés DNSSEC, ainsi que la propagation des changements aux serveurs DNS. Assurez-vous de suivre les bonnes pratiques de gestion des clés recommandées par les fournisseurs de logiciels.
 
 
 
