@@ -33,19 +33,19 @@ Ici, ce n'est pas réellement une attaque au sens propre du terme dans la mesure
 
 # Menaces/failles et risques
 
-Type de failles | Vulnérable | Probabilité | Impact | Implémentation de contre-mesures
---- | -------------| -------------- | -------------- | -------------- 
-[2] Injection SQL | OUI | 100% | élevé | Non
-[1] Injection XSS | OUI | 100% | élevé | Non
-Bruteforce  | OUI | 100% | modéré | Non
-Composants et services | Non | 10% | élevé | Oui
-[3] MITM/Sniff | Non | 10% | élevé | élevé | Oui
-Privilèges et configurations | Non | 10% | très élévé | Oui
+Type de failles | Vulnérable | Probabilité | Impact | Risque | Implémentation de contre-mesures
+--- | -------------| -------------- | --------------  | -------------- | -------------- 
+[2] Injection SQL | OUI | 100% | élevé | élevé | Non
+[1] Injection XSS | OUI | 100% | élevé | élevé| Non
+Bruteforce  | OUI | 100% | modéré | modéré | Non
+Composants et services | Non | 10% | élevé | faible | Oui
+[3] MITM/Sniff | Non | 10% | élevé | élevé | faible| Oui
+Privilèges et configurations | Non | 10% | très élévé  | faible | Oui
 
 # Contre-mesures par menace & mise en place
 
 ## MITM/Sniff
-Des certificats SSL (MITM/sniff de données) ont été mis en place sur les 2 sites externes.
+Des certificats SSL (MITM/sniff de données) ont été mis en place sur les 2 sites externes. Certbot a été utilisé afin de pouvoir les créer dans les conteneurs et de les liés aux différents sites configurés avec le virtual hosting (certbot utilisant let's encrypt comme signataire des certificats).
 
 ![HTTPS_ADM](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/744f7f98-dfa8-47a8-9fc3-96d06ac7847a)
 <br>
