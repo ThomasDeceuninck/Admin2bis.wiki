@@ -47,7 +47,7 @@ Voici une analyse des différentes options de sécurité pour le DNS, avec leurs
 En résumé, chaque option de sécurité pour le DNS a ses avantages et inconvénients. DNSSEC et les résolveurs DNSSec-aware offrent une protection contre les attaques de type cache poisoning et MITM, tandis que DoT et DoH offrent une protection contre l'interception.
 
 
-# Comparatif des solutions
+# Couverture des solutions
 
 solutions | Cache Poisoning | Man-in-the-middle (ID Spoofing)| Interception/surveillance | Déni de service | facilité/remarque implémentation 
 ---       |     ---         |             ---                |         ---               |    ---          | -------
