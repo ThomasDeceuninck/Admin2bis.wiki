@@ -18,7 +18,7 @@ En résumé, l'architecture proposée consiste à héberger le site vitrine en H
 
 
 - **support de PHP**. ayant un site imposé en PHP, il est nécessaire que le service soit capable de le supporter. Cette condition est sine qua non.
-- **supporte les certificats TLS et https**. Dans le cadre de ce travail nous seront amenés à sécuriser nos sites. Ils est donc nécessaire de choisir des technologies qui s'incluent dans cette démarche.
+- **supporte les certificats TLS et https**. Dans le cadre de ce travail nous serons amenés à sécuriser nos sites. Ils est donc nécessaire de choisir des technologies qui s'incluent dans cette démarche et que nous puissions avoir la main sur le processus.
 - **prix/accessibilité**. Est ce que le service est il couteux et quelle est sa politique de partage (opensource, propriétaire, location...).
 - **documentation**. Est ce que le service possède une grande communauté active pouvant fournir des informations, tuto, astuces ou marche à suivre. Cela prend aussi en compte les guides d'utilisations fournis par l'entreprise elle même.
 - **personnalisable**. Est ce que le service est un bloc "tout fait" ou est ce qu'il y a la possibilité de le modifier selon nos envies. La facilité de personnalisation est aussi prise en compte.
@@ -39,7 +39,7 @@ En résumé, l'architecture proposée consiste à héberger le site vitrine en H
 
 service |support PHP|https| prix/accessibilité | documentation | personnalisable | Développement durable | autre
 -|-|-|-|-|-|-|-
-IIS|non|oui mais le prend en charge|essai gratuit puis sur demande[1]|faible[2]|faible|pas d'engagement sur l'avenir et service dérivé non opensource|/
+IIS|non|oui mais le prend en charge (pas de personnalisation)|essai gratuit puis sur demande[1]|faible[2]|faible|pas d'engagement sur l'avenir et service dérivé non opensource|/
 Apache|oui|oui|gratuit et opensource[3]|élevée[4]|élevé|/|expérience acquise sur ce service[5]
 Nginx|oui|oui|gratuit et opensource[3]|élevée[6]|moyen|/|permet le multithread par rapport à son concurrent direct[4]
 Google web service|oui par contournement|oui|payant inclut dans un forfait cloud[7]|faible[7]|faible|engagements promis sur l'avenir mais service dérivé de Apache et non opensource|il est disponible dans un pack de services d'hébergement proposé par google[7]
