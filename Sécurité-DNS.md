@@ -126,6 +126,8 @@ pour finir il faut enregistrer dans le registrar (auprès du professeur) afin qu
 
 # Monitoring et maintenance
 
+### Monitoring
+
 Une fois que le service fonctionne, il est important de pouvoir le maintenir fonctionnel. Voici une liste de bons réflexes à faire régulièrement pour vérifier que le service ne possède pas de problèmes.
 
 - Vérifiez les performances : Utilisez des outils de benchmarking comme DNSPerf ou DNSBench pour mesurer les performances de votre service DNSSEC. Vous pouvez effectuer des tests de charge pour évaluer les temps de réponse et identifier les éventuels goulots d'étranglement. cela peut permettre d'optimiser la configuration de votre serveur DNSSEC en fonction des résultats des tests.
@@ -136,6 +138,9 @@ Une fois que le service fonctionne, il est important de pouvoir le maintenir fon
 
 - Gardez les clés à jour : Utilisez des outils de gestion de clés DNSSEC tels que OpenDNSSEC ou Knot DNS pour gérer les clés de signature (KSK) et les clés de zone (ZSK). Ces outils facilitent la rotation et la mise à jour régulière des clés DNSSEC, ainsi que la propagation des changements aux serveurs DNS. Assurez-vous de suivre les bonnes pratiques de gestion des clés recommandées par les fournisseurs de logiciels.
 
+### Maintenance
+
+Le seul point de maintenance nécessaire serait dans le cas où on désirerait changer/supprimer/ajouter un ressource record. Dans ce cas il est nécessaire 
 
 
 # bibliographie
