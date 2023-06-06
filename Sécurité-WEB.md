@@ -47,6 +47,9 @@ Privilèges et configurations | Non | 10% | très élévé | Oui
 ## MITM/Sniff
 Des certificats SSL (MITM/sniff de données) ont été mis en place sur les 2 sites externes.
 
+![HTTPS_ADM](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/744f7f98-dfa8-47a8-9fc3-96d06ac7847a)
+![HTTPS_ADM_2png](https://github.com/ThomasDeceuninck/Admin2bis/assets/71380301/47fd19a4-ce22-4faa-bd62-04e0ba61b6c4)
+
 ## Injections
 
 Beaucoup d'injections sont évitables dans la mesure où une vérification des caractères peut être mise en place de façon relativement simple. (ex: interdire/détecter les caractères '\' ou '/')
@@ -58,7 +61,14 @@ Les composants et services ont été mis à jour. Concernant le hardening des se
 ## Privilèges et configurations
 
 Une restriction de privilège a été appliqué dans la gestion des utilisateurs dans la base de données (Principe du moindre privilège).
-
+```
+CREATE USER 'userb2b_select'@'%' IDENTIFIED BY 'Zh0qtDbBRiKsmX4V8dES';
+CREATE USER 'userb2b_insert'@'%' IDENTIFIED BY 'Ah0qtDsoCK89S6dzv9sd';
+GRANT SELECT ON b2b.* TO 'userb2b_select'@'172.20.2.4';
+GRANT INSERT ON b2b.* TO 'userb2b_insert'@'172.20.2.4';
+CREATE USER 'userinternal'@'%' IDENTIFIED BY '9Y8WlgYjPzZznK5SMn2Z';
+GRANT SELECT ON internal.* TO 'userinternal'@'172.20.4.6';
+```
 # Risques résiduels
 
 Il reste toujours des risques liés aux composants dans la mesure où ceux-ci peuvent être visés par une faille 0day. De même, il reste toujours des risques liés au bruteforce dans les champs de formulaires et aux injections (XSS et SQL) étant donné qu'aucune contre-mesure n'a été mise en place
